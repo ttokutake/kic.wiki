@@ -16,7 +16,7 @@
 
 - WebFramework のように、各コマンド用関数の最初に`.kic/config.toml`や`.kic/ignore`の存在を確認する validate 機能をもう少し簡潔にしたい
   - `src/lib/cmd_helper.rs`ではなく`src/lib/validate.rs`みたいなファイル名にして、`Ok(())`と`Err(why)`を返すようなものにしたい
-    - `Struct`をうまく使えば、`validate.rs`も不要か？(Controller に近いイメージ)
+  - `Struct`をうまく使えば、`validate.rs`も不要か？(Controller に近いイメージ)
 - `panic!`を多用しているが、将来的には OS の返すエラーコードによってメッセージや処理を分けるようにしたい
 - `fs_helper.rs`は削除したい。`crate walkdir`を使ったら解決か？
 - コーディングスタイルを確立したい

@@ -12,6 +12,7 @@
       さらに言えば、cron の対象を記しておくファイルが必要で、
       `kic start`や`kic end`、`kic destroy`した時にはそのファイルを修正する必要がある
   - ユーザの cron に`.kic/config.toml`を元に`kic sweep`と`kic burn`の設定をする
+- `restore`コマンドの実現
 
 # Implementation
 

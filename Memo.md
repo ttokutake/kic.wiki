@@ -17,3 +17,8 @@
 - WebFramework のように、各コマンド用関数の最初に`.kic/config.toml`や`.kic/ignore`の存在を確認する validate 機能をもう少し簡潔にしたい
 - `panic!`を多用しているが、将来的には OS の返すエラーコードによってメッセージや処理を分けるようにしたい
 - `Struct`をうまく使うようにしたい (例えばコマンドなど)
+
+# Reference
+
+- https://doc.rust-lang.org
+- http://doc.crates.io/crates-io.html

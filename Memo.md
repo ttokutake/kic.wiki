@@ -15,9 +15,6 @@
 
 # Implementation
 
-- WebFramework のように、各コマンド用関数の最初に`.kic/config.toml`や`.kic/ignore`の存在を確認する validate 機能をもう少し簡潔にしたい
-  - `src/lib/cmd_helper.rs`ではなく`src/lib/validate.rs`みたいなファイル名にして、`Ok(())`と`Err(why)`を返すようなものにしたい
-  - `Struct`をうまく使えば、`validate.rs`も不要か？(Controller に近いイメージ)
 - `panic!`を多用しているが、将来的には OS の返すエラーコードによってメッセージや処理を分けるようにしたい
 - `fs_helper.rs`は削除したい。`crate walkdir`を使ったら解決か？
 - コーディングスタイルを確立したい
@@ -25,6 +22,27 @@
   - `Err(why)`の`why`よりも良い名前
   - doc(コメント) と test が一切出来ていない
   - Travis CI と Coverall を使いたい
+
+# Soon
+
+- `Trait Command`と`Struct Init`、`Struct Set` ... を作成
+  - ディレクトリ構成が変わる
+```
+src --- main.rs
+     |
+     +- constants.rs
+     |
+     +- lib          --- *_helper.rs
+     |
+     +- command      --- command.rs
+                      |
+                      +- init.rs
+                      |
+                      +- set.rs
+                      |
+                     ...
+```
+- コマンドから`help`を削除。ヘルプだけはオプション形式`kic {-h,--help}`で出力するスタイルに転換
 
 # Reference
 

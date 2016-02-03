@@ -26,6 +26,7 @@
 - doc(コメント) と test が一切出来ていない
 - white box よりは black box なテストの方が有効そう
 - Travis CI と Coverall を使いたい
+- `create_path!`というマクロを作ったら便利かも
 
 # Soon
 

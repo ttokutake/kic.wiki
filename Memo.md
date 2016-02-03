@@ -52,5 +52,5 @@ src --- main.rs
 
 # Reference
 
-- https://doc.rust-lang.org
+- https://doc.rust-lang.org/std/
 - http://doc.crates.io/crates-io.html

@@ -16,7 +16,6 @@
 
 # Implementation
 
-- `Result`から`Ok`だけ取り出すメソッドチェーンの部分は`flat_map()`の中で`Result.iter()`を使うと実現可能？
 - `fs_helper.rs`は削除したい。`crate walkdir`を使ったら解決か？
 - 設定ファイルに対する`Struct`の作成すると良さそう。存在チェックや read/write 処理を持たせるイメージ
 - `panic!`を多用しているが、将来的には OS の返すエラーコードによってメッセージや処理を分けるようにしたい
@@ -26,7 +25,7 @@
 - doc(コメント) と test が一切出来ていない
 - white box よりは black box なテストの方が有効そう
 - Travis CI と Coverall を使いたい
-- `create_path!`というマクロを作ったら便利かも
+- `path!`というマクロを作ったら便利かも
 
 # Soon
 
@@ -48,8 +47,7 @@ src --- main.rs
                      ...
 ```
 - コマンドから`help`を削除。ヘルプだけはオプション形式`kic {-h,--help}`で出力するスタイルに転換
-- `is_file()`と`is_dir()`だけで十分。`exitsts()`は不要
-- `filter()` + `map()` => `filter_map()`
+- `into()` + `cloned()` を多用しているが`into_iter()`を使えという話がある
 
 # Reference
 

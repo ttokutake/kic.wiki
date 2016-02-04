@@ -47,7 +47,6 @@ src --- main.rs
                      ...
 ```
 - コマンドから`help`を削除。ヘルプだけはオプション形式`kic {-h,--help}`で出力するスタイルに転換
-- `into()` + `cloned()` を多用しているが`into_iter()`を使えという話がある
 
 # Reference
 

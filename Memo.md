@@ -19,6 +19,7 @@
 # Implementation
 
 - 設定ファイルに対する`Struct`の作成すると良さそう。存在チェックや read/write 処理を持たせるイメージ
+- `unwrap()`の撲滅
 - `panic!`を多用しているが、将来的には OS の返すエラーコードによってメッセージや処理を分けるようにしたい
 - `OK`や`ERROR`などのタグ付きメッセージ出力関数
 - コーディングスタイルを確立したい
@@ -28,7 +29,6 @@
 - Travis CI と Coverall を使いたい
 
 # Soon
-- `crate walkdir`を使う
 
 - under choice
 

@@ -18,7 +18,6 @@
 
 # Implementation
 
-- `fs_helper.rs`は削除したい。`crate walkdir`を使ったら解決か？
 - 設定ファイルに対する`Struct`の作成すると良さそう。存在チェックや read/write 処理を持たせるイメージ
 - `panic!`を多用しているが、将来的には OS の返すエラーコードによってメッセージや処理を分けるようにしたい
 - `OK`や`ERROR`などのタグ付きメッセージ出力関数
@@ -27,9 +26,9 @@
 - doc(コメント) と test が一切出来ていない
 - white box よりは black box なテストの方が有効そう
 - Travis CI と Coverall を使いたい
-- `path!`, `path_buf!`というマクロを作ったら便利かも
 
 # Soon
+- `crate walkdir`を使う
 
 - under choice
 

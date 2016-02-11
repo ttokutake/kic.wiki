@@ -31,24 +31,7 @@
 
 # Soon
 
-- `Trait Command`と`Struct Init`、`Struct Set` ... を作成
-  - ディレクトリ構成が変わる
-```
-src --- main.rs
-     |
-     +- constants.rs
-     |
-     +- lib          --- *_helper.rs
-     |
-     +- command      --- command.rs
-                      |
-                      +- init.rs
-                      |
-                      +- set.rs
-                      |
-                     ...
-```
-- コマンドから`help`を削除。ヘルプだけはオプション形式`kic {-h,--help}`で出力するスタイルに転換
+- under choice
 
 # Reference
 

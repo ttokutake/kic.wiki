@@ -35,6 +35,7 @@ let vector = vec![1, 2, 3]
     .collect::<Vec<int>>();
 ```
   - `macro_rule!`のパターンマッチの`;`は必ずつける
+  - `return`を使うときは必ず`;`をつける
 - doc(コメント) と test が一切出来ていない
 - white box よりは black box なテストの方が有効そう
 - Travis CI と Coverall を使いたい

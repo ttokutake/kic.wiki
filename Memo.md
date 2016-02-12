@@ -16,30 +16,33 @@
   - cron が実行された時のログについては、それぞれの`.kic`下に保存してあげるのがわかりやすそう。`.kic/warehouse/YYYY-MM-DD/{sweep,burn}.log`
 - `restore`コマンドの実現
 
+# CodingStyle
+
+- メソッドチェーン
+  - 短ければ 1 行
+  - 複数行の場合は 1 行 1 メソッド。最初のメソッドも必ず改行
+  ```rust
+  let vector = vec![1, 2, 3]
+      .iter()
+      .map(|e| e + 1)
+      .collect::<Vec<int>>();
+  ```
+- `macro_rule!`のパターンマッチの`;`は必ずつける
+- `return`
+  - 使うときは必ず`;` or `,`をつける
+  - `return` + "メッセージ出力などの値を返さない式" を用いるのであれば、1 行にまとめて良い
+```rust
+return println!("error!");
+```
+- `use`
+  - 自分で作成した`fn`・`trait`・`struct`を除いて、`*`は使わない
+  - 自分で作成したものを除いて、`fn`を直接インポートしない
+
 # Implementation
 
 - `panic!`を多用しているが、将来的には OS の返すエラーコードによってメッセージや処理を分けるようにしたい
   - `enum CliError`の作成、`impl {Display,Debug,Error,From} for CliError`の実装
 - `OK`や`ERROR`などのタグ付きメッセージ出力関数
-- コーディングスタイルの確立
-  - メソッドチェーン
-    - 短ければ 1 行
-    - 複数行の場合は 1 行 1 メソッド。最初のメソッドも必ず改行
-    ```rust
-    let vector = vec![1, 2, 3]
-        .iter()
-        .map(|e| e + 1)
-        .collect::<Vec<int>>();
-    ```
-  - `macro_rule!`のパターンマッチの`;`は必ずつける
-  - `return`を使うときは必ず`;`をつける
-  - `return` + "メッセージ出力" などの値を返さない式を用いるのであれば、1 行にまとめて良い
-  ```rust
-  return println!("error!");
-  ```
-  - `use`について
-    - 自分で作成した`fn`・`trait`・`struct`を除いて、`*`は使わない
-    - 自分で作成したものを除いて、`fn`を直接インポートしない
 - doc(コメント) と test が一切出来ていない
 - white box よりは black box なテストの方が有効そう
 - Travis CI と Coverall を使いたい

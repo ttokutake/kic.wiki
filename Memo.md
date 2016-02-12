@@ -20,7 +20,6 @@
 
 - 設定ファイルに対する`Struct`の作成すると良さそう。存在チェックや read/write 処理を持たせるイメージ
   - ひとまず`src/lib/setting.rs`にまとめるのもあり
-- `unwrap()`の撲滅
 - `panic!`を多用しているが、将来的には OS の返すエラーコードによってメッセージや処理を分けるようにしたい
   - `enum CliError`の作成、`impl {Display,Debug,Error,From} for CliError`の実装
 - `OK`や`ERROR`などのタグ付きメッセージ出力関数

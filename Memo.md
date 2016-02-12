@@ -24,8 +24,17 @@
 - `panic!`を多用しているが、将来的には OS の返すエラーコードによってメッセージや処理を分けるようにしたい
   - `enum CliError`の作成、`impl {Display,Debug,Error,From} for CliError`の実装
 - `OK`や`ERROR`などのタグ付きメッセージ出力関数
-- コーディングスタイルを確立したい
-  - メソッドチェーンの書き方(短ければ一列？`iter()`だけは改行しない？)
+- コーディングスタイルの確立
+  - メソッドチェーン
+    - 短ければ 1 行
+    - 複数行の場合は 1 行 1 メソッド。最初のメソッドも必ず改行
+    ```rust
+let vector = vec![1, 2, 3]
+    .iter()
+    .map(|e| e + 1)
+    .collect::<Vec<int>>();
+```
+  - `macro_rule!`のパターンマッチの`;`は必ずつける
 - doc(コメント) と test が一切出来ていない
 - white box よりは black box なテストの方が有効そう
 - Travis CI と Coverall を使いたい

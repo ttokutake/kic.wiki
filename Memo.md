@@ -37,6 +37,9 @@
   ```rust
   return println!("error!");
   ```
+  - `use`について
+    - 自分で作成した`fn`・`trait`・`struct`を除いて、`*`は使わない
+    - 自分で作成したものを除いて、`fn`を直接インポートしない
 - doc(コメント) と test が一切出来ていない
 - white box よりは black box なテストの方が有効そう
 - Travis CI と Coverall を使いたい
@@ -45,7 +48,6 @@
 
 - 設定ファイルに対する`Struct`の作成すると良さそう。存在チェックや read/write 処理を持たせるイメージ
   - ひとまず`src/lib/setting.rs`にまとめるのもあり
-- `PathBuf::file_name().and_then(OsStr::to_str)`はエラーメッセージが一つ足りないので追加しておく。2箇所あるので関数にもする
 - under choice
 
 # Reference

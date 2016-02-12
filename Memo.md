@@ -47,7 +47,6 @@
 # Soon
 
 - 設定ファイルに対する`Struct`の作成すると良さそう。存在チェックや read/write 処理を持たせるイメージ
-  - ひとまず`src/lib/setting.rs`にまとめるのもあり
 - under choice
 
 # Reference

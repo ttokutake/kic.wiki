@@ -29,11 +29,11 @@
     - 短ければ 1 行
     - 複数行の場合は 1 行 1 メソッド。最初のメソッドも必ず改行
     ```rust
-let vector = vec![1, 2, 3]
-    .iter()
-    .map(|e| e + 1)
-    .collect::<Vec<int>>();
-```
+    let vector = vec![1, 2, 3]
+        .iter()
+        .map(|e| e + 1)
+        .collect::<Vec<int>>();
+    ```
   - `macro_rule!`のパターンマッチの`;`は必ずつける
   - `return`を使うときは必ず`;`をつける
 - doc(コメント) と test が一切出来ていない

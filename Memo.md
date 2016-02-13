@@ -50,6 +50,7 @@
 # Soon
 
 - `sweep`コマンドの作成
+- `.kic/warehouse`を`init`コマンドで作成
 - under choice
 
 # Reference

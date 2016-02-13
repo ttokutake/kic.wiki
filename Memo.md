@@ -50,8 +50,6 @@
 # Soon
 
 - `sweep`コマンドの作成
-- `lib::io.rs`と`fn echo()`の作成
-- `command::Destroy::main()`で yes/no の問い合わせ
 - under choice
 
 # Reference

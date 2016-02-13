@@ -49,7 +49,9 @@
 
 # Soon
 
-- 設定ファイルに対する`Struct`の作成すると良さそう。存在チェックや read/write 処理を持たせるイメージ
+- 設定ファイルにまつわる処理はすべて`lib::setting.rs`にまとめる
+- `lib::io.rs`と`fn echo()`の作成
+- `command::Destroy::main()`で yes/no の問い合わせ
 - under choice
 
 # Reference

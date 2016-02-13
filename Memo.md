@@ -31,9 +31,9 @@
 - `return`
   - 使うときは必ず`;` or `,`をつける
   - `return` + "メッセージ出力などの値を返さない関数・マクロ" を用いるのであれば、1 行にまとめて良い
-```rust
-return println!("error!");
-```
+  ```rust
+  return println!("error!");
+  ```
 - `use`
   - 自分で作成した`fn`・`trait`・`struct`を除いて、`*`は使わない
   - 自分で作成したものを除いて、`fn`を直接インポートしない

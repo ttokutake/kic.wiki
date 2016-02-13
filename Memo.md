@@ -49,10 +49,9 @@
 
 # Soon
 
-- 設定ファイルにまつわる処理はすべて`lib::setting.rs`にまとめる
+- `sweep`コマンドの作成
 - `lib::io.rs`と`fn echo()`の作成
 - `command::Destroy::main()`で yes/no の問い合わせ
-- `walk_dir()`が意図通りの動作になっていない
 - under choice
 
 # Reference

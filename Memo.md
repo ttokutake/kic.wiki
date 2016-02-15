@@ -16,6 +16,7 @@
   - それぞれのユーザの cron に一時間毎に実行される`kic sweep`と`kic burn`を記述
   - `.kic`を持つディレクトリがない時には cron の記述を削除したい (`kic sweep`と`kic burn`がそれを担当するのは微妙か？コマンド増やすか？)
   - cron が実行された時のログについては、それぞれの`.kic`下に保存してあげるのがわかりやすそう。`.kic/warehouse/YYYY-MM-DD/{sweep,burn}.log`
+- `sweep`と`burn`コマンドは dry-run を実装
 - `restore`コマンドの実現
 
 # CodingStyle

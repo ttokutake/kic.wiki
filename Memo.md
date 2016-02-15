@@ -52,6 +52,8 @@
 # Soon
 
 - `sweep`コマンドの作成
+  - 空ディレクトリの削除
+  - `create_dir_all()`をまとめる
 - under choice
 
 # Reference

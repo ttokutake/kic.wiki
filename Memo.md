@@ -43,6 +43,7 @@
 
 # Implementation
 
+- 細かい動作について何をしているかをメッセージ出力しないと、エラーの詳細がわからない
 - `panic!`を多用しているが、将来的には OS の返すエラーコードによってメッセージや処理を分けるようにしたい
   - `enum CliError`の作成、`impl {Display,Debug,Error,From} for CliError`の実装
 - `OK`や`ERROR`などのタグ付きメッセージ出力関数

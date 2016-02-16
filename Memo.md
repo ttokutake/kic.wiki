@@ -50,6 +50,7 @@
 - doc(コメント) と test が一切出来ていない
 - white box よりは black box なテストの方が有効そう
 - Travis CI と Coverall を使いたい
+- https://doc.rust-lang.org/std/fs/struct.DirBuilder.html こんなのが出ていた
 
 # Soon
 

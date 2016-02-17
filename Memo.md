@@ -43,7 +43,6 @@
 
 # Implementation
 
-- 細かい動作について何をしているかをメッセージ出力しないと、エラーの詳細がわからない
 - `panic!`を多用しているが、将来的には OS の返すエラーコードによってメッセージや処理を分けるようにしたい
   - `enum CliError`の作成、`impl {Display,Debug,Error,From} for CliError`の実装
   - `std::io::error::ErrorKind`は 1.6.0 だと残念ながら private なので使えない
@@ -52,14 +51,13 @@
 - doc(コメント) と test が一切出来ていない
 - white box よりは black box なテストの方が有効そう
 - Travis CI と Coverall を使いたい
-- https://doc.rust-lang.org/std/fs/struct.DirBuilder.html こんなのが出ていた => 微妙。使わないかも
-- `lib::fs.rs`の`walk_dir()`と`enumerate_only_dirs_under()`の共通部分をまとめたいし、名前も変えたい
 
 # Soon
 
+- 細かい動作について何をしているかをメッセージ出力しないと、エラーの詳細がわからない
 - `sweep`
-  - dir 削除後、`dust`上に再作成をする
   - 現実装ではディレクトリのパーミッションなどに差分が出てしまうため、なんとか維持したい
+- `lib::fs.rs`の`walk_dir()`と`enumerate_only_dirs_under()`の共通部分をまとめたいし、名前も変えたい
 - under choice
 
 # Reference

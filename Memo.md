@@ -57,6 +57,9 @@
 
 # Soon
 
+- `sweep`
+  - dir 削除後、`dust`上に再作成をする
+  - 現実装ではディレクトリのパーミッションなどに差分が出てしまうため、なんとか維持したい
 - under choice
 
 # Reference

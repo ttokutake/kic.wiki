@@ -50,13 +50,13 @@
 - doc(コメント) と test が一切出来ていない
 - white box よりは black box なテストの方が有効そう
 - Travis CI と Coverall を使いたい
-- https://doc.rust-lang.org/std/fs/struct.DirBuilder.html こんなのが出ていた
+- https://doc.rust-lang.org/std/fs/struct.DirBuilder.html こんなのが出ていた => 微妙。使わないかも
 
 # Soon
 
 - `sweep`コマンドの作成
   - 空ディレクトリの削除
-    - 深さの降順でソートする必要がある。もしくは深さ優先探索の後行順が`walkdir`に存在すればベスト
+    - 深さの降順でソートする必要がある
     - ディレクトリが空かどうかの判定は「`read_dir` + 空かどうかの判定」で関数化した方がお行儀が良い
 - under choice
 

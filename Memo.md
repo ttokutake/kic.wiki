@@ -46,6 +46,8 @@
 - 細かい動作について何をしているかをメッセージ出力しないと、エラーの詳細がわからない
 - `panic!`を多用しているが、将来的には OS の返すエラーコードによってメッセージや処理を分けるようにしたい
   - `enum CliError`の作成、`impl {Display,Debug,Error,From} for CliError`の実装
+  - `std::io::error::ErrorKind`は 1.6.0 だと残念ながら private なので使えない
+  - 最新の master を見ても、「ディレクトリが空でない」というエラーコード(39)は`ErrorKind::Other`に分類されている模様
 - `OK`や`ERROR`などのタグ付きメッセージ出力関数
 - doc(コメント) と test が一切出来ていない
 - white box よりは black box なテストの方が有効そう

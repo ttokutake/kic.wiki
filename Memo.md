@@ -53,13 +53,10 @@
 - white box よりは black box なテストの方が有効そう
 - Travis CI と Coverall を使いたい
 - https://doc.rust-lang.org/std/fs/struct.DirBuilder.html こんなのが出ていた => 微妙。使わないかも
+- `lib::fs.rs`の`walk_dir()`と`enumerate_only_dirs_under()`の共通部分をまとめたいし、名前も変えたい
 
 # Soon
 
-- `sweep`コマンドの作成
-  - 空ディレクトリの削除
-    - 深さの降順でソートする必要がある
-    - ディレクトリが空かどうかの判定は「`read_dir` + 空かどうかの判定」で関数化した方がお行儀が良い
 - under choice
 
 # Reference

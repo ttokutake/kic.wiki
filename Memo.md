@@ -66,7 +66,6 @@ match hoge {
 
 # Soon
 
-- タグ付きメッセージを出力する関数
 - `burn`の作成
 - under choice
 

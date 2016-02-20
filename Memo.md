@@ -57,7 +57,6 @@
 # Soon
 
 - crate `getops` について調べる
-- プログラムの名前を`constant.rs`に追加する。関数をわざわざ使うのはやめる
 - `burn`の作成
 - under choice
 

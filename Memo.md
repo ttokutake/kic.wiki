@@ -65,6 +65,7 @@ match hoge {
 
 # Soon
 
+- タグ付きメッセージを出力する関数
 - crate `getops` について調べる
 - `burn`の作成
 - under choice

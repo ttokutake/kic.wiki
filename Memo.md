@@ -59,6 +59,7 @@ match hoge {
 - `sweep`
   - 現実装ではディレクトリのパーミッションなどに差分が出てしまうため、なんとか維持したい
   - 作成時間を調べて、直近 1 時間で作成されていたら削除しない
+- crate `getops`が使えるかどうか調査
 - doc(コメント) と test が一切出来ていない
 - white box よりは black box なテストの方が有効そう
 - Travis CI と Coverall を使いたい
@@ -66,7 +67,6 @@ match hoge {
 # Soon
 
 - タグ付きメッセージを出力する関数
-- crate `getops` について調べる
 - `burn`の作成
 - under choice
 

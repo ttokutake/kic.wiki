@@ -52,6 +52,7 @@ match hoge {
 
 # Implementation
 
+- `lib::fs::ls()`の作成
 - `panic!`を多用しているが、将来的には OS の返すエラーコードによってメッセージや処理を分けるようにしたい
   - `enum CliError`の作成、`impl {Display,Debug,Error,From} for CliError`の実装
   - `std::io::error::ErrorKind`は rust 1.6.0 だと残念ながら private なので使えない

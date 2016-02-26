@@ -18,6 +18,7 @@
   - cron が実行された時のログについては、それぞれの`.kic`下に保存してあげるのがわかりやすそう。`.kic/warehouse/YYYY-MM-DD/{sweep,burn}.log`
 - `sweep`と`burn`コマンドは dry-run を実装
 - `restore`コマンドの実現
+- `status`コマンド
 
 # CodingStyle
 

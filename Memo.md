@@ -70,6 +70,7 @@ match hoge {
 
 - `lib::fs::ls()`の作成
 - `lib::setting.rs`以外のファイルでは、メッセージ出力をしないようにする。`Result`を返すようにする
+- `Tag::Warning`は削除して、`Tag::Error`を使う
 - under choice
 
 # Reference

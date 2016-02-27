@@ -77,7 +77,7 @@ match hoge {
   - `add`
   - `remove`
   - `current`
-- `set`コマンドの実装？
+- `config`コマンドの実装？
   - `sweep priod <value>`
   - `sweep time <value>`
   - `burn after <value>`

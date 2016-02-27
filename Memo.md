@@ -73,7 +73,6 @@ match hoge {
 
 # Soon
 
-- `status`コマンドの実装？
 - `ignore`コマンドの実装？
   - `add`
   - `remove`

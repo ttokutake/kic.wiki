@@ -73,7 +73,6 @@ match hoge {
   - `lib::fs::extract_base()`は削除 (Done)
   - `lib::fs::extract_file_name()`は変更 (Errorを作成してそれを返すように変更する)
   - `lib::io::read_line_from_stdin()`は変更 (Done)
-- `Tag::Warning`は削除して、`Tag::Error`を使う
 - under choice
 
 # Reference

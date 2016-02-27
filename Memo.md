@@ -69,7 +69,6 @@ match hoge {
 
 # Soon
 
-- `lib::fs::ls()`の作成
 - `status`コマンドの実装？
 - `ignore`コマンドの実装？
   - `add`

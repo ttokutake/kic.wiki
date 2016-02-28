@@ -75,6 +75,8 @@ match hoge {
 
 - `ignore`コマンドの実装？
   - `add`
+    - `File::create()`の部分を`lib::setting::create_ignore_file`と共通化したい
+    - `command::init.rs`にて`walk_dir()` => `File::create()`しているが、`Notice`の場合は無駄
   - `remove`
   - `current`
 - `config`コマンドの実装？

@@ -61,6 +61,7 @@ match hoge {
   - `enum CliError`の作成、`impl {Display,Debug,Error,From} for CliError`の実装
   - `std::io::error::ErrorKind`は rust 1.6.0 だと残念ながら private なので使えない
   - 最新の master を見ても、「ディレクトリが空でない」というエラーコード(39)は`ErrorKind::Other`に分類されている模様
+  - ライブラリ部分でないのであれば、`Err<String>`を受け流していくやり方でも良いかも
 - `sweep`
   - 現実装ではディレクトリのパーミッションなどに差分が出てしまうため、なんとか維持したい
   - 作成時間を調べて、直近 1 時間で作成されていたら削除しない
@@ -73,6 +74,7 @@ match hoge {
 
 # Soon
 
+- `Tag::Okay`を使うほとんどの場合、メッセージは`Done`で十分。関数を作ってそれを使うようにする
 - `ignore`コマンドの実装？
   - `add`
     - `File::create()`の部分を`lib::setting::create_ignore_file`と共通化したい

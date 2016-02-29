@@ -81,7 +81,7 @@ match hoge {
   - `remove`
   - `current`
 - `config`コマンドの実装？
-  - `sweep priod <value>`
+  - `sweep period <value>`
   - `sweep time <value>`
   - `burn after <value>`
 - under choice

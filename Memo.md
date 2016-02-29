@@ -75,6 +75,7 @@ match hoge {
 
 # Soon
 
+- `lib::io::print_with_error()`を使うようにする
 - `ignore`コマンドの実装？
   - `add`
     - `File::create()`の部分を`lib::setting::create_ignore_file`と共通化したい

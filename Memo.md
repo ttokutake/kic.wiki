@@ -74,7 +74,6 @@ match hoge {
 
 # Soon
 
-- `Tag::Okay`を使うほとんどの場合、メッセージは`Done`で十分。関数を作ってそれを使うようにする
 - `ignore`コマンドの実装？
   - `add`
     - `File::create()`の部分を`lib::setting::create_ignore_file`と共通化したい

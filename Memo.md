@@ -57,16 +57,15 @@ match hoge {
 
 # Implementation
 
-- 表示とかの仕事を渡して、`Err<_>`のときはそれを実行してから`return Err(())`する`macro_rule!`でも作ってみるか？
 - `panic!`を多用しているが、将来的には OS の返すエラーコードによってメッセージや処理を分けるようにしたい
   - `enum CliError`の作成、`impl {Display,Debug,Error,From} for CliError`の実装
   - `std::io::error::ErrorKind`は rust 1.6.0 だと残念ながら private なので使えない
   - 最新の master を見ても、「ディレクトリが空でない」というエラーコード(39)は`ErrorKind::Other`に分類されている模様
   - ライブラリ部分でないのであれば、`Err<()>`を受け流していくやり方でも良いかも。メッセージ出力などは終えている前提で、フロー制御だけさせるイメージ
+  - 表示とかの仕事を渡して、`Err<_>`のときはそれを実行してから`return Err(())`する`macro_rule!`でも作ってみるか？
 - `sweep`
   - 現実装ではディレクトリのパーミッションなどに差分が出てしまうため、なんとか維持したい
   - 作成時間を調べて、直近 1 時間で作成されていたら削除しない
-- UTF-8で表せないファイル名の扱いをどうするか真剣に考える。今のままだと無視されるものと`panic!`を起こすものが混在している
 - crate `getops`が使えるかどうか調査
 - 各コマンドのヘルプメッセージ
 - doc(コメント) と test が一切出来ていない
@@ -75,7 +74,7 @@ match hoge {
 
 # Soon
 
-- `lib::io::print_with_error()`を使うようにする
+- UTF-8で表せないファイル名の扱いをどうするか真剣に考える。今のままだと無視されるものと`panic!`を起こすものが混在している
 - `ignore`コマンドの実装？
   - `add`
     - `File::create()`の部分を`lib::setting::create_ignore_file`と共通化したい

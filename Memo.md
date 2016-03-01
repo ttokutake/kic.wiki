@@ -81,6 +81,7 @@ match hoge {
     - `command::init.rs`にて`walk_dir()` => `File::create()`しているが、`Notice`の場合は無駄
   - `remove`
   - `current`
+  - `clear`
 - `config`コマンドの実装？
   - `sweep period <value>`
   - `sweep time <value>`

@@ -75,6 +75,7 @@ match hoge {
 # Soon
 
 - UTF-8で表せないファイル名の扱いをどうするか真剣に考える。今のままだと無視されるものと`panic!`を起こすものが混在している
+  - というよりも処理の部分は基本的に`OsStr`or`OsString`のままでよくて、表示するときだけ`str`or`String`にするべきだった
 - `ignore`コマンドの実装？
   - `add`
     - `File::create()`の部分を`lib::setting::create_ignore_file`と共通化したい

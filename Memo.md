@@ -57,6 +57,7 @@ match hoge {
 
 # Implementation
 
+- https://doc.rust-lang.org/std/process/fn.exit.html の注意書き
 - `sweep`
   - 現実装ではディレクトリのパーミッションなどに差分が出てしまうため、なんとか維持したい
   - 作成時間を調べて、直近 1 時間で作成されていたら削除しない
@@ -68,7 +69,6 @@ match hoge {
 
 # Soon
 
-- シェルコマンドなので、`std::process::exit(1)`を使うようにする。`panic!`とかその辺を諸々入れ替える
 - UTF-8で表せないファイル名の扱いをどうするか真剣に考える。今のままだと無視されるものと`panic!`を起こすものが混在している
   - というよりも処理の部分は基本的に`OsStr`or`OsString`のままでよくて、表示するときだけ`str`or`String`にするべきだった
 - `ignore`コマンドの実装？

@@ -57,11 +57,6 @@ match hoge {
 
 # Implementation
 
-- `panic!`を多用しているが、将来的には OS の返すエラーコードによってメッセージや処理を分けるようにしたい
-  - `enum CliError`の作成、`impl {Display,Debug,Error,From} for CliError`の実装
-  - `std::io::error::ErrorKind`は rust 1.6.0 だと残念ながら private なので使えない
-  - 最新の master を見ても、「ディレクトリが空でない」というエラーコード(39)は`ErrorKind::Other`に分類されている模様
-させるイメージ
 - `sweep`
   - 現実装ではディレクトリのパーミッションなどに差分が出てしまうため、なんとか維持したい
   - 作成時間を調べて、直近 1 時間で作成されていたら削除しない
@@ -73,6 +68,7 @@ match hoge {
 
 # Soon
 
+- シェルコマンドなので、`std::process::exit(1)`を使うようにする。`panic!`とかその辺を諸々入れ替える
 - UTF-8で表せないファイル名の扱いをどうするか真剣に考える。今のままだと無視されるものと`panic!`を起こすものが混在している
   - というよりも処理の部分は基本的に`OsStr`or`OsString`のままでよくて、表示するときだけ`str`or`String`にするべきだった
 - `ignore`コマンドの実装？

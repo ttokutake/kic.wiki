@@ -19,6 +19,7 @@
   - それぞれのユーザはホーム下に`.kicrc`的なファイル(or ディレクトリ)を持つ
   - `.kicrc`にはとりあえず`.kic`ディレクトリが存在するディレクトリをリストアップする予定
   - それぞれのユーザの cron に設定値にしたがって実行される`kic sweep`と一時間毎に実行される`kic burn`を記述
+  - cron の記述は[ここから]と[ここまで]みたいに囲ってあげて、その中を編集する形にする
   - `.kic`を持つディレクトリがない時には cron の記述を削除したい (`kic sweep`と`kic burn`がそれを担当するのは微妙か？コマンド増やすか？)
   - cron が実行された時のログについては、それぞれの`.kic`下に保存してあげるのがわかりやすそう。`.kic/warehouse/YYYY-MM-DD/{sweep,burn}.log`
 - `sweep`と`burn`コマンドは dry-run を実装
@@ -57,8 +58,6 @@ match hoge {
 
 # Implementation
 
-- https://doc.rust-lang.org/std/process/fn.exit.html の注意書き
-  - 上記注意書きを考慮すると、やはり`main()`まで`Err<()>`を運んで行って、最後に`std::process::exit()`した方が良さそうか？
 - `sweep`
   - 現実装ではディレクトリのパーミッションなどに差分が出てしまうため、なんとか維持したい
   - 作成時間を調べて、直近 1 時間で作成されていたら削除しない
@@ -74,6 +73,8 @@ match hoge {
 - UTF-8で表せないファイル名の扱いをどうするか真剣に考える。今のままだと無視されるものと`panic!`を起こすものが混在している
   - 処理の部分は基本的に`OsStr`or`OsString`のままでよくて、表示するときだけ`str`or`String`にするべきだった
   - 加工する時は`str`とかにする必要もあるので、上の方針も微妙か？でも加工は文字列操作ではなく、`Path`でやっていけば良いか？
+- `enum CliError`を作成する。`kic`で起きうる全てのエラーをまとめておく
+- `main()`で`Result`を受け取って、最後の最後で`std::process::exit()`を使うようにする
 - `ignore`コマンドの実装？
   - `add`
     - `File::create()`の部分を`lib::setting::create_ignore_file`と共通化したい

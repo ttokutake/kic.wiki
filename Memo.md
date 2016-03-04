@@ -58,6 +58,7 @@ match hoge {
 # Implementation
 
 - https://doc.rust-lang.org/std/process/fn.exit.html の注意書き
+  - 上記注意書きを考慮すると、やはり`main()`まで`Err<()>`を運んで行って、最後に`std::process::exit()`した方が良さそうか？
 - `sweep`
   - 現実装ではディレクトリのパーミッションなどに差分が出てしまうため、なんとか維持したい
   - 作成時間を調べて、直近 1 時間で作成されていたら削除しない
@@ -71,8 +72,8 @@ match hoge {
 # Soon
 
 - UTF-8で表せないファイル名の扱いをどうするか真剣に考える。今のままだと無視されるものと`panic!`を起こすものが混在している
-  - というよりも処理の部分は基本的に`OsStr`or`OsString`のままでよくて、表示するときだけ`str`or`String`にするべきだった
-  - 加工する時は`str`とかにする必要もあるので、上記方針も微妙か？
+  - 処理の部分は基本的に`OsStr`or`OsString`のままでよくて、表示するときだけ`str`or`String`にするべきだった
+  - 加工する時は`str`とかにする必要もあるので、上の方針も微妙か？でも加工は文字列操作ではなく、`Path`でやっていけば良いか？
 - `ignore`コマンドの実装？
   - `add`
     - `File::create()`の部分を`lib::setting::create_ignore_file`と共通化したい

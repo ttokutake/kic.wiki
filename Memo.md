@@ -24,6 +24,7 @@
   - cron が実行された時のログについては、それぞれの`.kic`下に保存してあげるのがわかりやすそう。`.kic/warehouse/YYYY-MM-DD/{sweep,burn}.log`
 - `sweep`と`burn`コマンドは dry-run を実装
 - `restore`コマンドの実現
+- UTF-8で認識できないファイル・ディレクトリは基本的に無視される(`kic`に干渉されない)
 
 # CodingStyle
 
@@ -71,7 +72,6 @@ match hoge {
 
 # Soon
 
-- UTF-8で表せないファイル名は基本的に無視するような実装にする
 - `enum CliError`を作成する。`kic`で起きうる全てのエラーをまとめておく
 - `main()`で`Result`を受け取って、最後の最後で`std::process::exit()`を使うようにする
 - `ignore`コマンドの実装？

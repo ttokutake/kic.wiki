@@ -37,7 +37,16 @@
       .map(|e| e + 1)
       .collect::<Vec<int>>();
   ```
-- `macro_rule!`のパターンマッチの`;`は必ずつける
+- `match {}`について`return`しない場合は必ず`;`をつける
+```rust
+fn hoge() {
+    let hoge: Option<int> = Some(1);
+    match {
+        Some(i) => println!("Just({})", i),
+        None    => println!("Nothing"),
+    };
+}
+```
 - `match`の各パターンに対して、複数行で中括弧を使う場合も最後はカンマをつける
 ```rust
 match hoge {
@@ -47,6 +56,7 @@ match hoge {
   None => (),
 }
 ```
+- `macro_rule!`のパターンマッチの`;`は必ずつける
 - `return`
   - 使うときは必ず`;` or `,`をつける
   - `return` + "メッセージ出力などの値を返さない関数・マクロ" を用いるのであれば、1 行にまとめて良い

@@ -73,6 +73,8 @@ match hoge {
 # Soon
 
 - `enum CliError`を作成する。`kic`で起きうる全てのエラーをまとめておく
+  - `Usage` and `UsageKind`
+  - `EssentialLack` and `EssentialKind`
 - `main()`で`Result`を受け取って、最後の最後で`std::process::exit()`を使うようにする
 - `ignore`コマンドの実装？
   - `remove`

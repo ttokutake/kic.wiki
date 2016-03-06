@@ -77,9 +77,6 @@ match hoge {
 - `enum CliError`を作成する。`kic`で起きうる全てのエラーをまとめておく
 - `main()`で`Result`を受け取って、最後の最後で`std::process::exit()`を使うようにする
 - `ignore`コマンドの実装？
-  - `add`
-    - `File::create()`の部分を`lib::setting::create_ignore_file`と共通化したい
-    - `command::init.rs`にて`walk_dir()` => `File::create()`しているが、`Notice`の場合は無駄
   - `remove`
   - `current`
   - `clear`

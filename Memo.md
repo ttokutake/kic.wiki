@@ -83,6 +83,8 @@ match hoge {
 
 # Soon
 
+- わざわざ`to_str`でUTF-8に変換しなくて良いところを直す
+  - `command::sweep::move_files_to_dust_box()`
 - `use as`を使って型名は一意にしてしまう
   - `std::Error`と`io::Error`
   - `std::fs::DirEntry`と`walkdir::DirEntry`

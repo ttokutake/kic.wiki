@@ -83,6 +83,7 @@ match hoge {
 
 # Soon
 
+- `use as`を使って型名は一意にしてしまう
 - `enum CliError`を作成する。`kic`で起きうる全てのエラーをまとめておく
   - 各箇所(特に`lib::setting`)で必要となる`Error`を作成する
   - `command::execute()`の返り値を`Ok<(), CliError>`とする

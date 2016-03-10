@@ -86,7 +86,7 @@ match hoge {
 - わざわざ`to_str`でUTF-8に変換しなくて良いところを直す
   - `command::sweep::move_files_to_dust_box()`
 - `use as`を使って型名は一意にしてしまう
-  - `std::Error`と`io::Error`、`regex::Error`
+  - `toml::ParseError`と`toml::Value`
   - `std::fs::DirEntry`と`walkdir::DirEntry`
 - `Config`と`RunningPlace`、`Usage`に関して、`kind`を`private`にする？そのため、エラーの作成は関数を通して行うことにする？
 - `enum CliError`を作成する。`kic`で起きうる全てのエラーをまとめておく

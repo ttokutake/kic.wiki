@@ -89,7 +89,7 @@ match hoge {
 
 - わざわざ`to_str`でUTF-8に変換しなくて良いところを直す
   - `command::sweep::move_files_to_dust_box()`
-- `Config`と`RunningPlace`、`Usage`に関して、`kind`を`private`にする？そのため、エラーの作成は関数を通して行うことにする？
+- `Config`と`RunningPlace`、`Usage`に関して、`kind`を`private`にする。そのために`new()`を作成する
 - `enum CliError`を作成する。`kic`で起きうる全てのエラーをまとめておく
   - 各箇所(特に`lib::setting`)で必要となる`Error`を作成する
   - `command::execute()`の返り値を`Ok<(), CliError>`とする

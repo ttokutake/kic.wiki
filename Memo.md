@@ -87,8 +87,6 @@ match hoge {
 
 # Soon
 
-- わざわざ`to_str`でUTF-8に変換しなくて良いところを直す
-  - `command::sweep::move_files_to_dust_box()`
 - `ignore`コマンドの実装？
   - `remove`
   - `current`

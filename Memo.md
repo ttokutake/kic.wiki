@@ -87,10 +87,6 @@ match hoge {
 
 # Soon
 
-- `ignore`コマンドの実装？
-  - `remove`
-  - `current`
-  - `clear`
 - `config`コマンドの実装？
   - `sweep period <value>`
   - `sweep time <value>`

@@ -89,12 +89,6 @@ match hoge {
 
 - わざわざ`to_str`でUTF-8に変換しなくて良いところを直す
   - `command::sweep::move_files_to_dust_box()`
-- `UsageKind`を`Command`でそのまま置き換えたい
-- `enum CliError`を作成する。`kic`で起きうる全てのエラーをまとめておく
-  - 各箇所(特に`lib::setting`)で必要となる`Error`を作成する
-  - `command::execute()`の返り値を`Ok<(), CliError>`とする
-  - `validate_at_first()`は`command::execute()`の中に入れてしまう
-  - `main()`で`Result`を受け取って、最後の最後で`std::process::exit()`を使うようにする
 - `ignore`コマンドの実装？
   - `remove`
   - `current`

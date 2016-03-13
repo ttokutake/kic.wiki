@@ -89,9 +89,8 @@ match hoge {
 # Soon
 
 - `config`コマンドの実装？
-  - `sweep period <value>`
-  - `sweep time <value>`
-  - `burn after <value>`
+  - `<{sweep.period, sweep.time, burn.after}> <value>`
+  - `toml::Value` or `toml::Table`を丸ごと`String`にする術がないかも
 - `start`コマンドの実装？
 - `end`コマンドの実装？
 - under choice

@@ -91,6 +91,8 @@ match hoge {
   - `sweep period <value>`
   - `sweep time <value>`
   - `burn after <value>`
+- `start`コマンドの実装？
+- `end`コマンドの実装？
 - under choice
 
 # Reference

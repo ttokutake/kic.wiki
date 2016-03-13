@@ -88,6 +88,8 @@ match hoge {
 
 # Soon
 
+- method記法に直した方が良さそうなものを直す
+  - `lib::fs::to_string()`
 - `config`コマンドの実装？
   - `<{sweep.period, sweep.time, burn.after}> <value>`
   - `toml::Value` or `toml::Table`を丸ごと`String`にする術がないかも

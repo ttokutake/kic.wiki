@@ -87,7 +87,7 @@ match hoge {
 
 # Soon
 
-- `enum`が思った以上に便利な使い方にできるかも
+- `enum`が思った以上に便利な使い方にできるかも。`Hello::Hoge as i32`とすると`1`になる
 ```rust
 enum Hello {
   Hoge = 1,

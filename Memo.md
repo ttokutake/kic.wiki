@@ -99,9 +99,6 @@ enum Hello {
   - `command::burn`と`command::config`のところは重複がある
 - method記法に直した方が良さそうなものを直す
   - `lib::fs::to_string()`
-- `config`コマンドの実装？
-  - `<{sweep.period, sweep.time, burn.after}> <value>`
-  - `toml::Value` or `toml::Table`を丸ごと`String`にする術がないかも
 - `start`コマンドの実装？
 - `end`コマンドの実装？
 - under choice

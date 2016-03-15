@@ -73,7 +73,6 @@ match hoge {
 
 # Implementation
 
-- 設定関係の処理をする構造体を作るか？
 - permissionの問題だったときに、処理を無視する部分とエラーになる部分を明確に分けたい
 - `sweep`
   - 現実装ではディレクトリのパーミッションなどに差分が出てしまうため、なんとか維持したい
@@ -88,6 +87,8 @@ match hoge {
 
 # Soon
 
+- 設定関係の処理をする構造体を作る
+  - `command::burn`と`command::config`のところは重複がある
 - method記法に直した方が良さそうなものを直す
   - `lib::fs::to_string()`
 - `config`コマンドの実装？

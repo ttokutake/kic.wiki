@@ -87,6 +87,14 @@ match hoge {
 
 # Soon
 
+- `enum`が思った以上に便利な使い方にできるかも
+```rust
+enum Hello {
+  Hoge = 1,
+  Fuga = 2,
+  Piyo = 3,
+}
+```
 - 設定関係の処理をする構造体を作る
   - `command::burn`と`command::config`のところは重複がある
 - method記法に直した方が良さそうなものを直す

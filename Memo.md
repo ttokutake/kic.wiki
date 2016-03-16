@@ -74,16 +74,17 @@ match hoge {
 # Implementation
 
 - permissionの問題だったときに、処理を無視する部分とエラーになる部分を明確に分けたい
+- newtype patternが使えそうなところは使ってみたい
+- 各コマンドのヘルプメッセージ
+- doc(コメント) と test が一切出来ていない
+- white box よりは black box なテストの方が有効そう
+- Travis CI と Coverall を使いたい
 - `sweep`
   - 現実装ではディレクトリのパーミッションなどに差分が出てしまうため、なんとか維持したい
   - 作成時間を調べて、直近 1 時間で作成されていたら削除しない
 - オプションをもう少し丁寧に扱うようにする
   - `git`などを参考にする
   - `crate getops`はこちらのスタイルには合わないため使用しない予定
-- 各コマンドのヘルプメッセージ
-- doc(コメント) と test が一切出来ていない
-- white box よりは black box なテストの方が有効そう
-- Travis CI と Coverall を使いたい
 
 # Soon
 
@@ -95,6 +96,7 @@ enum Hello {
   Piyo = 3,
 }
 ```
+- `use`の並び順を整理する => https://aturon.github.io/style/imports.html
 - 設定関係の処理をする構造体を作る
   - `command::burn`と`command::config`のところは重複がある
 - method記法に直した方が良さそうなものを直す

@@ -64,7 +64,7 @@ match hoge {
   return println!("error!");
   ```
 - `use`
-  - `extern`とその`use`は最初に書く。
+  - `extern`とその`use`は最初に書く
   - `*`は使わない
   - 勘違いを起こしやすい名前の`item`はaliasを使う
   ```rust

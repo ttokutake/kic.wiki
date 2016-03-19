@@ -65,7 +65,7 @@ match hoge {
   ```
 - `use`
   - `extern`とその`use`は最初に書く
-  - `*`は使わない
+  - `*`は極力使わない
   - 勘違いを起こしやすい名前の`item`はaliasを使う
   ```rust
   use std::io::Error as IoError

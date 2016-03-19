@@ -88,14 +88,6 @@ match hoge {
 
 # Soon
 
-- `enum`が思った以上に便利な使い方にできるかも。`Hello::Hoge as i32`とすると`1`になる
-```rust
-enum Hello {
-  Hoge = 1,
-  Fuga = 2,
-  Piyo = 3,
-}
-```
 - `use`の並び順を整理する => https://aturon.github.io/style/imports.html
 - 設定関係の処理をする構造体を作る
   - `command::burn`と`command::config`のところは重複がある

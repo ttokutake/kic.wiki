@@ -88,7 +88,6 @@ match hoge {
 
 # Soon
 
-- `use`の並び順を整理する => https://aturon.github.io/style/imports.html
 - 設定関係の処理をする構造体を作る
   - `command::burn`と`command::config`のところは重複がある
 - method記法に直した方が良さそうなものを直す

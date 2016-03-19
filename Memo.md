@@ -64,8 +64,8 @@ match hoge {
   return println!("error!");
   ```
 - `use`
-  - 自分で作成した`fn`・`trait`・`struct`を除いて、`*`は使わない
-  - 自分で作成したものを除いて、`fn`を直接インポートしない
+  - `extern`とその`use`は最初に書く。
+  - `*`は使わない
   - 勘違いを起こしやすい名前の`item`はaliasを使う
   ```rust
   use std::io::Error as IoError

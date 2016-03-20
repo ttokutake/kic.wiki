@@ -93,8 +93,9 @@ match hoge {
 - 出力が多くてうっとおしい気がしてきたんので、減らす
 - method記法に直した方が良さそうなものを直す
   - `lib::fs::to_string()`
-- `start`コマンドの実装？
-- `end`コマンドの実装？
+- `config init`サブコマンドの実装
+- `start`コマンドの実装
+- `end`コマンドの実装
 - under choice
 
 # Reference

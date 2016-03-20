@@ -91,6 +91,7 @@ match hoge {
 - 設定関係の処理をする構造体を作る
   - `command::burn`と`command::config`のところは重複がある
 - `enums.rs`を作成した方が良いかもしれない
+- 出力が多くてうっとおしい気がしてきたんので、減らす
 - method記法に直した方が良さそうなものを直す
   - `lib::fs::to_string()`
 - `start`コマンドの実装？

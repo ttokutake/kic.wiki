@@ -73,8 +73,6 @@ match hoge {
 
 # Implementation
 
-- permissionの問題だったときに、処理を無視する部分とエラーになる部分を明確に分けたい
-- newtype patternが使えそうなところは使ってみたい
 - 各コマンドのヘルプメッセージ
 - doc(コメント) と test が一切出来ていない
 - white box よりは black box なテストの方が有効そう
@@ -85,6 +83,7 @@ match hoge {
 - オプションをもう少し丁寧に扱うようにする
   - `git`などを参考にする
   - `crate getops`はこちらのスタイルには合わないため使用しない予定
+- newtype patternが使えそうなところは使ってみたい
 
 # Soon
 
@@ -93,9 +92,9 @@ match hoge {
   - `burn`するディレクトリを`Info`で出力
 - `config init`サブコマンドの実装
   - `ignore {init, clear}`もだが、ユーザに yes/no を問い合わせるか？
+- permissionの問題だったときに、処理を無視する部分とエラーになる部分を明確に分けたい
 - `start`コマンドの実装
 - `end`コマンドの実装
-- under choice
 
 # Reference
 

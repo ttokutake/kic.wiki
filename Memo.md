@@ -92,6 +92,7 @@ match hoge {
   - `burn`するディレクトリを`Info`で出力
 - `config init`サブコマンドの実装
   - `ignore {init, clear}`もだが、ユーザに yes/no を問い合わせるか？
+- `sweep`のローカルメソッドは`for`を外に出した方が良さげか？
 - permissionの問題だったときに、処理を無視する部分とエラーになる部分を明確に分けたい
 - `start`コマンドの実装
 - `end`コマンドの実装

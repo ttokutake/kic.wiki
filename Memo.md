@@ -89,10 +89,6 @@ match hoge {
 # Soon
 
 - 必要そうな標準出力メッセージを追加していく
-- `UserInterrupted`エラーを作成するか
-- 空ディレクトリ削除方法を変更
-- method記法に直した方が良さそうなものを直す
-  - `lib::fs::to_string()`
 - `config init`サブコマンドの実装
 - `start`コマンドの実装
 - `end`コマンドの実装

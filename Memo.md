@@ -88,8 +88,7 @@ match hoge {
 # Soon
 
 - 必要そうな標準出力メッセージを追加していく
-  - `sweep`するファイルを`Info`で出力
-  - `burn`するディレクトリを`Info`で出力
+  - `destroy`とかその辺に`OK`メッセージがほしいか？
 - `config init`サブコマンドの実装
   - `ignore {init, clear}`もだが、ユーザに yes/no を問い合わせるか？
 - `sweep`のローカルメソッドは`for`を外に出した方が良さげか？

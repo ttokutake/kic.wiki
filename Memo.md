@@ -89,8 +89,8 @@ match hoge {
 # Soon
 
 - 必要そうな標準出力メッセージを追加していく
-  - `sweep`したファイルを`Info`で出力
-  - `burn`したディレクトリを`Info`で出力
+  - `sweep`するファイルを`Info`で出力
+  - `burn`するディレクトリを`Info`で出力
 - `config init`サブコマンドの実装
   - `ignore {init, clear}`もだが、ユーザに yes/no を問い合わせるか？
 - `start`コマンドの実装

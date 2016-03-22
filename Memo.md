@@ -91,7 +91,7 @@ match hoge {
   - `destroy`とかその辺に`OK`メッセージがほしいか？
 - `config init`サブコマンドの実装
   - `ignore {init, clear}`もだが、ユーザに yes/no を問い合わせるか？
-- `sweep`のローカルメソッドは`for`を外に出した方が良さげか？
+- `Sweep.move_dir_to_dust_box()`は`remove_dir_all()`=>`create_dir_all()`みたいにもっと成功しやすい内容にする？
 - permissionの問題だったときに、処理を無視する部分とエラーになる部分を明確に分けたい
 - `start`コマンドの実装
 - `end`コマンドの実装

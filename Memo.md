@@ -73,7 +73,7 @@ match hoge {
 
 # Implementation
 
-- white box よりは black box なテストの方が有効そう
+- black box なテスト(Rustのintegration testではない)
 - Travis CI と Coverall を使いたい
 - `sweep`
   - 現実装ではディレクトリのパーミッションなどに差分が出てしまうため、なんとか維持したい

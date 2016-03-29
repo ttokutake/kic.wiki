@@ -88,6 +88,7 @@ match hoge {
 - `lib::ignore::Ignore`の作成
   - `lib::setting`にあるファイル作成などの処理も全てこちらに担当させる
   - `lib::config::Config`も同様に修正していく
+  - `lib::setting`の下に`lib::config`と`lib::ignore`を移した方が良いかも
 - `str`・`Path`の`.as_ref()`はガンガン使って良い気がしてきたので、関数の引数を修正していく
 - 初期に実装していたように、すでに存在する設定ファイルは`init`コマンドでいじらない方が良さそう
 - testを順次作成する

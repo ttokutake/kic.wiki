@@ -75,6 +75,7 @@ match hoge {
 
 - black box なテスト(Rustのintegration testではない)
 - Travis CI と Coverall を使いたい
+- `--version`に対応
 - `sweep`
   - 現実装ではディレクトリのパーミッションなどに差分が出てしまうため、なんとか維持したい
   - 作成時間を調べて、直近 1 時間で作成されていたら削除しない
@@ -84,6 +85,7 @@ match hoge {
 
 # Soon
 
+- `lib::ignore::Ignore`の作成？
 - testを順次作成する
 - オプションをもう少し丁寧に扱うようにする
   - `git`などを参考にする

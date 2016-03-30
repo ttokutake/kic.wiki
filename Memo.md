@@ -85,6 +85,7 @@ match hoge {
 
 # Soon
 
+- `iter().find(|_| true)`よりは`iter().next()`の方がシンプル
 - `lib::ignore::Ignore`の作成
   - `lib::setting`にあるファイル作成などの処理も全てこちらに担当させる
   - `lib::config::Config`も同様に修正していく

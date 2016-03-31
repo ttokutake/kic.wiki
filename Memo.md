@@ -86,9 +86,7 @@ match hoge {
 # Soon
 
 - `iter().find(|_| true)`よりは`iter().next()`の方がシンプル
-- `lib::ignore::Ignore`の作成
-  - `lib::setting`にあるファイル作成などの処理も全てこちらに担当させる
-  - `lib::config::Config`も同様に修正していく
+- `lib::config::Config`を`lib::ignore::Ignore`と同様に修正する
 - `str`・`Path`の`.as_ref()`はガンガン使って良い気がしてきたので、関数の引数を修正していく
 - 初期に実装していたように、すでに存在する設定ファイルは`init`コマンドでいじらない方が良さそう
 - testを順次作成する

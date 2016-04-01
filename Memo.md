@@ -85,7 +85,6 @@ match hoge {
 
 # Soon
 
-- `lib::setting::ignore::Ignore`を参考にして`lib::setting::config::Config`を改善
 - `lib::setting::storage::Storate`というゴミ箱関連の操作を担当する構造体を作成する
 - 初期に実装していたように、すでに存在する設定ファイルは`init`コマンドでいじらない方が良さそう
 - testを順次作成する

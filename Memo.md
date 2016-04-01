@@ -85,6 +85,9 @@ match hoge {
 
 # Soon
 
+- `lib::setting::storage`と`command::sweep`の全体的な見直し
+  - `squeeze_dusts()`のとこは`CannotHappenError`で良いのか？
+  - `squeeze_empty_dir_only()`にリネーム
 - 初期に実装していたように、すでに存在する設定ファイルは`init`コマンドでいじらない方が良さそう
 - testを順次作成する
 - オプションをもう少し丁寧に扱うようにする

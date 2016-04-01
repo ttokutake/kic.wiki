@@ -88,6 +88,7 @@ match hoge {
 - `lib::setting::storage`と`command::sweep`の全体的な見直し
   - `squeeze_dusts()`のとこは`CannotHappenError`で良いのか？
   - `squeeze_empty_dir_only()`にリネーム
+  - `dir_ordered_by_descending_depth()`に関して、`AsRef<Path>`が実装されているなら`WalkDirEntry`のままで良い
 - 初期に実装していたように、すでに存在する設定ファイルは`init`コマンドでいじらない方が良さそう
 - testを順次作成する
 - オプションをもう少し丁寧に扱うようにする

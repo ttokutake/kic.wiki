@@ -94,6 +94,7 @@ match hoge {
 
 # Soon
 
+- `Command::inquiry()`をもっと共通化
 - testを順次作成する
 - 必要そうな標準出力メッセージを追加していく
   - `destroy`とかその辺に`OK`メッセージがほしいか？

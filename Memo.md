@@ -73,22 +73,20 @@ match hoge {
 
 # Implementation
 
-- black box なテスト(Rustのintegration testではない)
-- Travis CI と Coverall を使いたい
-- `--version`に対応
+- オプション
+  - `--version`
+  - `--dry-run`
+- blackboxテスト(Rustのintegration testは使えない)
+- Travis CIを使いたい
 - `sweep`
   - 現実装ではディレクトリのパーミッションなどに差分が出てしまうため、なんとか維持したい
   - 作成時間を調べて、直近 1 時間で作成されていたら削除しない
-- newtype patternが使えそうなところは使ってみたい
 - `OsStr`と`OsString`を直接ファイルに書き込めるようなら、全て`Path`と`PathBuf`で操作するようにしたい
 - binaryの場合はdocumantationをどうすれば良いのかわからない
 
 # Soon
 
 - testを順次作成する
-- オプションをもう少し丁寧に扱うようにする
-  - `git`などを参考にする
-  - `crate getops`はこちらのスタイルには合わないため使用しない予定
 - 必要そうな標準出力メッセージを追加していく
   - `destroy`とかその辺に`OK`メッセージがほしいか？
   - たぶん今のエラー表示だけでは何に失敗したのかわからないものが出るはずなので、何をしようとしているかの表示くらいは出すべきか？

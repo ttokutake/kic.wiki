@@ -73,6 +73,9 @@ match hoge {
 
 # Implementation
 
+- gitとかcargoのように、内部のディレクトリのどこにいても使えるようにしたい。
+[`canonicalize()`](https://doc.rust-lang.org/std/fs/fn.canonicalize.html) が使えるか？
+ただ、絶対パスになってしまうとディレクトリ移動されたときにアボン
 - オプション
   - `--version`
   - `--dry-run`

@@ -78,12 +78,13 @@ match hoge {
 
 # Implementation
 
+- gitとかcargoのように、内部のディレクトリのどこにいても使えるようにしたい
+  - [`canonicalize()`](https://doc.rust-lang.org/std/fs/fn.canonicalize.html) が使えるか？
+  - ただ、絶対パスになってしまうとディレクトリ移動されたときにアボン
 - オプション
   - `--version`
   - `--dry-run`
 - blackboxテスト(Rustのintegration testは使えない)
-- testを順次作成する
-  - どうやらテストは非同期実行らしく、`lib::fs`のテストはたまにしか成功しない。同期実行用のAttributeが出てくるまで待つか？
 - Travis CIを使いたい
 - `sweep`
   - 現実装ではディレクトリのパーミッションに差分が出てしまうため、なんとか維持したい
@@ -93,12 +94,11 @@ match hoge {
 
 # Soon
 
+- testを順次作成する
+  - どうやらテストは非同期実行らしく、`lib::fs`のテストはたまにしか成功しない
 - 必要そうな標準出力メッセージを追加していく
   - `destroy`とかその辺に`OK`メッセージがほしいか？
   - たぶん今のエラー表示だけでは何に失敗したのかわからないものが出るはずなので、何をしようとしているかの表示くらいは出すべきか？
-- gitとかcargoのように、内部のディレクトリのどこにいても使えるようにしたい
-  - [`canonicalize()`](https://doc.rust-lang.org/std/fs/fn.canonicalize.html) が使えるか？
-  - ただ、絶対パスになってしまうとディレクトリ移動されたときにアボン
 - `start`コマンドの実装
 - `end`コマンドの実装
 

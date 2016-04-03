@@ -78,9 +78,6 @@ match hoge {
 
 # Implementation
 
-- オプション
-  - `--version`
-  - `--dry-run`
 - `lib::setting`のテストを作成
 - blackboxテスト(Rustのintegration testは使えない)
 - Travis CIを使いたい
@@ -91,12 +88,12 @@ match hoge {
 
 # Soon
 
-- 必要そうな標準出力メッセージを追加していく
-  - `destroy`とかその辺に`OK`メッセージがほしいか？
-  - たぶん今のエラー表示だけでは何に失敗したのかわからないものが出るはずなので、何をしようとしているかの表示くらいは出すべきか？
 - gitとかcargoのように、内部のディレクトリのどこにいても使えるようにしたい
   - [`canonicalize()`](https://doc.rust-lang.org/std/fs/fn.canonicalize.html) が使えるか？
   - ただ、絶対パスになってしまうとディレクトリ移動されたときにアボン
+- オプション
+  - `--version`
+  - `--dry-run`
 - `start`コマンドの実装
 - `end`コマンドの実装
 

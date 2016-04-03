@@ -91,8 +91,7 @@ match hoge {
 
 # Soon
 
-- `lib::setting::config`のデフォルト値を定数化
-- `error.rb`の一部を`lib::setting`以下に移す
+- `error.rb`の一部を`lib::setting`以下に移す。ついでに`constant.rs`にあるファイル名の定義も移す
 - `lib::setting`のテストを作成
   - したいところだが、同期実行ができないとまともにできそうにない
   - ファイルをいじらない部分だけテストしておくか？

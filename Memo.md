@@ -78,6 +78,7 @@ match hoge {
 
 # Implementation
 
+- `enums.rs`みたいのを作ると、`command`と`usage`の対応をうまく紐付けることができそうか？
 - オプション
   - `--version`
   - `--dry-run`
@@ -90,6 +91,8 @@ match hoge {
 
 # Soon
 
+- `lib::setting::config`のデフォルト値を定数化
+- `error.rb`の一部を`lib::setting`以下に移す
 - `lib::setting`のテストを作成
   - したいところだが、同期実行ができないとまともにできそうにない
   - ファイルをいじらない部分だけテストしておくか？

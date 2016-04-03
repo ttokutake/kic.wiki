@@ -78,7 +78,9 @@ match hoge {
 
 # Implementation
 
-- `lib::setting`のテストを作成
+- オプション
+  - `--version`
+  - `--dry-run`
 - blackboxテスト(Rustのintegration testは使えない)
 - Travis CIを使いたい
 - `sweep`
@@ -88,12 +90,10 @@ match hoge {
 
 # Soon
 
+- `lib::setting`のテストを作成
 - gitとかcargoのように、内部のディレクトリのどこにいても使えるようにしたい
-  - [`canonicalize()`](https://doc.rust-lang.org/std/fs/fn.canonicalize.html) が使えるか？
+  - ignoreファイル作成時に [`canonicalize()`](https://doc.rust-lang.org/std/fs/fn.canonicalize.html) が使えるか？
   - ただ、絶対パスになってしまうとディレクトリ移動されたときにアボン
-- オプション
-  - `--version`
-  - `--dry-run`
 - `start`コマンドの実装
 - `end`コマンドの実装
 

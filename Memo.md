@@ -78,6 +78,10 @@ match hoge {
 
 # Implementation
 
+
+- `lib::setting`のテストを作成
+  - したいところだが、同期実行ができないとまともにできそうにない
+  - ファイルをいじらない部分だけテストしておくか？
 - オプション
   - `--version`
   - `--dry-run`
@@ -90,7 +94,6 @@ match hoge {
 
 # Soon
 
-- `lib::setting`のテストを作成
 - gitとかcargoのように、内部のディレクトリのどこにいても使えるようにしたい
   - ignoreファイル作成時に [`canonicalize()`](https://doc.rust-lang.org/std/fs/fn.canonicalize.html) が使えるか？
   - ただ、絶対パスになってしまうとディレクトリ移動されたときにアボン

@@ -81,14 +81,13 @@ match hoge {
 - オプション
   - `--version`
   - `--dry-run`
-- `lib::setting`のテストを順次作成する
+- `lib::setting`のテストを作成
 - blackboxテスト(Rustのintegration testは使えない)
 - Travis CIを使いたい
 - `sweep`
   - 現実装ではディレクトリのパーミッションに差分が出てしまうため、なんとか維持したい
   - 作成時間を調べて、直近 1 時間で作成されていたら削除しない
 - `OsStr`と`OsString`を直接ファイルに書き込めるようなら、全て`Path`と`PathBuf`で操作するようにしたい
-- binaryの場合はdocumantationをどうすれば良いのかわからない
 
 # Soon
 

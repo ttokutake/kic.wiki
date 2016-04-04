@@ -78,7 +78,6 @@ match hoge {
 
 # Implementation
 
-- `enums.rs`みたいのを作ると、`command`と`usage`の対応をうまく紐付けることができそうか？
 - オプション
   - `--version`
   - `--dry-run`

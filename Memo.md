@@ -81,8 +81,9 @@ match hoge {
 - オプション
   - `--version`
   - `--dry-run`
-- blackboxテスト(Rustのintegration testは使えない)
-- Travis CIを使いたい
+- blackboxテスト
+  - Rustのintegration testは使えない(と思う)
+  - rubyか？
 - `sweep`
   - 現実装ではディレクトリのパーミッションに差分が出てしまうため、なんとか維持したい
   - 作成時間を調べて、直近 1 時間で作成されていたら削除しない
@@ -91,8 +92,10 @@ match hoge {
 # Soon
 
 - `lib::setting`のテストを作成
-  - 今書いたテストはとりあえず実装
+  - 今書いてあるシナリオはとりあえず実装
   - [RUST_TEST_TASKS](http://smallcultfollowing.com/rust-int-variations/imem-umem/guide-testing.html#parallelism) という環境変数に`1`をセットすると同期実行できるか？
+  - 最悪、非同期実行だとしても一つだけシナリオが実行できるので、そこに重要な処理のテストを詰め込むか？
+- Travis CIを使いたい
 - `start`コマンドの実装
 - `end`コマンドの実装
 

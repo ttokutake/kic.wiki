@@ -92,8 +92,8 @@ match hoge {
 
 - `error.rb`の一部を`lib::setting`以下に移す。ついでに`constant.rs`にあるファイル名の定義も移す
 - `lib::setting`のテストを作成
-  - したいところだが、同期実行ができないとまともにできそうにない
-  - ファイルをいじらない部分だけテストしておくか？
+  - 今書いたテストはとりあえず実装
+  - [RUST_TEST_TASKS](http://smallcultfollowing.com/rust-int-variations/imem-umem/guide-testing.html#parallelism) という環境変数に`1`をセットすると同期実行できるか？
 - `start`コマンドの実装
 - `end`コマンドの実装
 

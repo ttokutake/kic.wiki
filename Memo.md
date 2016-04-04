@@ -90,7 +90,6 @@ match hoge {
 
 # Soon
 
-- `error.rb`の一部を`lib::setting`以下に移す。ついでに`constant.rs`にあるファイル名の定義も移す
 - `lib::setting`のテストを作成
   - 今書いたテストはとりあえず実装
   - [RUST_TEST_TASKS](http://smallcultfollowing.com/rust-int-variations/imem-umem/guide-testing.html#parallelism) という環境変数に`1`をセットすると同期実行できるか？

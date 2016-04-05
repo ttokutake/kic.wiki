@@ -91,7 +91,6 @@ match hoge {
 
 # Soon
 
-- `lib::setting::config`について、`set()`の前と`get()`の後に`validate()`を実行して、`validate()`はプライベート関数にする
 - `lib::setting`のテストを作成
   - 今書いてあるシナリオはとりあえず実装
   - [RUST_TEST_TASKS](http://smallcultfollowing.com/rust-int-variations/imem-umem/guide-testing.html#parallelism) という環境変数に`1`をセットすると同期実行できるか？

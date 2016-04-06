@@ -70,6 +70,9 @@ match hoge {
   ```rust
   use std::io::Error as IoError
   ```
+- attribute
+  - `struct`や`enum`には必ず`Debug`をderive
+  - `Error`を実装するものは必ず`PartialEq`をderive
 
 # OS依存部分
 

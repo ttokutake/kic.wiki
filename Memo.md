@@ -91,6 +91,8 @@ match hoge {
 
 # Soon
 
+- `lib::setting::config::{get, set}`は実行前にメッセージを出力
+- `burn.after`のバリデーションで`0`は弾かないといけない
 - `lib::setting`のテストを作成
   - 今書いてあるシナリオはとりあえず実装
   - [RUST_TEST_TASKS](http://smallcultfollowing.com/rust-int-variations/imem-umem/guide-testing.html#parallelism) という環境変数に`1`をセットすると同期実行できるか？

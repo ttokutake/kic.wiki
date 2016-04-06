@@ -96,7 +96,7 @@ match hoge {
 - `burn.after`のバリデーションで`0`は弾かないといけない
 - `lib::setting`のテストを作成
   - 今書いてあるシナリオはとりあえず実装
-  - [RUST_TEST_TASKS](http://smallcultfollowing.com/rust-int-variations/imem-umem/guide-testing.html#parallelism) という環境変数に`1`をセットすると同期実行できるか？
+  - [RUST_TEST_TASKS](http://smallcultfollowing.com/rust-int-variations/imem-umem/guide-testing.html#parallelism) という環境変数に`1`をセットすると同期実行できるかもしれないが、やりたくはない
   - エラーケースのテストに関しては、パターンマッチでとり出せるところまで頑張って取り出して、そこで`assert!`なり`panic!`しておくことで代替する。自分で定義したエラーに関しては`#[derive(PartialEq)]`をしておく。`CliError`は`ParseTomlError`とかがderiveしていないので無理
 - Travis CIを使いたい
 - `start`コマンドの実装

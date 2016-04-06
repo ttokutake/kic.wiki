@@ -91,6 +91,7 @@ match hoge {
 
 # Soon
 
+- `Error`の比較方法がさっぱりわからん。`#[derive]`でなんとかなるものなのか？
 - `lib::setting::config::{get, set}`は実行前にメッセージを出力
 - `burn.after`のバリデーションで`0`は弾かないといけない
 - `lib::setting`のテストを作成

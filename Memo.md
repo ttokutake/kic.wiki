@@ -94,10 +94,13 @@ match hoge {
 
 # Soon
 
-- `lib::setting`のテストを作成
-  - 今書いてあるシナリオはとりあえず実装
-  - [RUST_TEST_TASKS](http://smallcultfollowing.com/rust-int-variations/imem-umem/guide-testing.html#parallelism) という環境変数に`1`をセットすると同期実行できるかもしれないが、やりたくはない
 - 構造体とか`Enum`は全て`Debug`をderiveさせる
+- `Error`の見直し
+  - 調子に乗って`try!`しまくっていたが、`cause()`に突っ込みつつ適切なエラーを返すほうが良いに決まっている
+  - 見つけた箇所
+    - `Config::to_duration()`は`CannotHappenError`を返すようにする
+    - `Config::validate()`はコメントに書いてある
+    - ちょっと全体を眺めて探してみる
 - Travis CIを使いたい
 - `start`コマンドの実装
 - `end`コマンドの実装

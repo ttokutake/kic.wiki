@@ -91,6 +91,7 @@ match hoge {
   - 現実装ではディレクトリのパーミッションに差分が出てしまうため、なんとか維持したい
   - 作成時間を調べて、直近 1 時間で作成されていたら削除しない
 - `OsStr`と`OsString`を直接ファイルに書き込めるようなら、全て`Path`と`PathBuf`で操作するようにしたい
+- `r"hoge"`という書き方が[Regex](https://doc.rust-lang.org/regex/regex/index.html#example-find-a-date)に登場しているので書いているが、[reference](https://doc.rust-lang.org/reference.html#characters-and-strings)に説明がない。気持ち悪い。
 
 # Soon
 

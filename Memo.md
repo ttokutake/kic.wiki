@@ -91,16 +91,14 @@ match hoge {
   - 現実装ではディレクトリのパーミッションに差分が出てしまうため、なんとか維持したい
   - 作成時間を調べて、直近 1 時間で作成されていたら削除しない
 - `OsStr`と`OsString`を直接ファイルに書き込めるようなら、全て`Path`と`PathBuf`で操作するようにしたい
+- `Error`について
+  - `Error.cause()`を正しくセットした方が良いのかもしれないが、あんまり簡単にできなさそう + 有用性をわかっていないので保留中
+  - 具体的には以下の箇所
+    - https://github.com/ttokutake/kic/blob/master/src/lib/setting/config.rs#L189
+    - https://github.com/ttokutake/kic/blob/master/src/lib/setting/config.rs#L241
 
 # Soon
 
-- `Error`の見直し
-  - 調子に乗って`try!`しまくっていたが、`cause()`に突っ込みつつ適切なエラーを返すほうが良いに決まっている
-  - ちょっとやってみてわかったが、`cause()`を返すためにメンバーを増やすのはかなり読みづらさが増すので、そこは保留する
-  - 見つけた箇所
-    - `Config::to_duration()`は`CannotHappenError`を返すようにする
-    - `Config::validate()`はコメントに書いてある
-    - ちょっと全体を眺めて探してみる
 - Travis CIを使いたい
 - `start`コマンドの実装
 - `end`コマンドの実装

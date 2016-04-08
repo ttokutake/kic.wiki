@@ -24,7 +24,9 @@
   - cron が実行された時のログについては、それぞれの`.kic`下に保存してあげるのがわかりやすそう。`.kic/warehouse/YYYY-MM-DD/{sweep,burn}.log`
 - `sweep`と`burn`コマンドは dry-run を実装
 - `restore`コマンドの実現
-- UTF-8で認識できないファイル・ディレクトリは基本的に無視される(`kic`に干渉されない)
+- UTF-8で認識できない文字列を含む場合
+  - ファイルは基本的に無視される
+  - 空ディレクトリは削除される(はず)
 
 # CodingStyle
 
@@ -37,26 +39,28 @@
       .map(|e| e + 1)
       .collect::<Vec<int>>();
   ```
-- `match {}`について`return`しない場合は必ず`;`をつける
-```rust
-fn hoge() {
-    let hoge: Option<int> = Some(1);
-    match {
-        Some(i) => println!("Just({})", i),
-        None    => println!("Nothing"),
-    };
-}
-```
-- `match`の各パターンに対して、複数行で中括弧を使う場合も最後はカンマをつける
-```rust
-match hoge {
-  Some(_) => {
-    ...
-  },
-  None => (),
-}
-```
-- `macro_rule!`のパターンマッチの`;`は必ずつける
+- `match`
+  - `return`しない場合は必ず`;`をつける
+  ```rust
+  fn hoge() {
+      let hoge: Option<int> = Some(1);
+      match {
+          Some(i) => println!("Just({})", i),
+          None    => println!("Nothing"),
+      };
+  }
+  ```
+  - 中身の各パターンに対して、複数行で中括弧を使う場合も最後はカンマをつける
+  ```rust
+  match hoge {
+    Some(_) => {
+      ...
+    },
+    None => (),
+  }
+  ```
+- `macro_rule!`
+  - 各パターンマッチの最後の`;`は必ずつける
 - `return`
   - 使うときは必ず`;` or `,`をつける
 - `use`

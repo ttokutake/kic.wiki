@@ -80,7 +80,7 @@
   - `struct`や`enum`には必ず`Debug`をderive
   - `Error`を実装するものは必ず`PartialEq`をderive
 
-# OS依存部分
+# Dependency on OS
 
 - 実行禁止ディレクトリはLinuxしか登録していない
 - 隠しファイルの判定はいまのところWindows対応していない

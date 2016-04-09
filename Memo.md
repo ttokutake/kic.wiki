@@ -106,7 +106,6 @@
 
 # Soon
 
-- Travis CIを使いたい
 - `start`コマンドの実装
 - `end`コマンドの実装
 

@@ -108,6 +108,7 @@
 
 - `start`コマンドの実装
   - cronのライブラリがいくつかある？ => https://crates.io/keywords/cron
+  - crontabコマンドに標準入力受け付けがある模様。OS毎のファイルの位置とかは気にしなくてよさそう => https://hydrocul.github.io/wiki/commands/crontab.html
 - `end`コマンドの実装
 
 # Reference

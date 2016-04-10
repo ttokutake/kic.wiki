@@ -107,6 +107,7 @@
 # Soon
 
 - `start`コマンドの実装
+  - cronのライブラリがいくつかある？ => https://crates.io/keywords/cron
 - `end`コマンドの実装
 
 # Reference

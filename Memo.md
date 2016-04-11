@@ -113,7 +113,7 @@
   - crontabコマンドに標準入力受け付けがある模様。OS毎のファイルの位置とかは気にしなくてよさそう => https://hydrocul.github.io/wiki/commands/crontab.html
   - 現状の想定
     1. `$ crontab -l`で現在の設定取得
-    2. 設定ファイルに従って内容の書き換え(正直parseする利点があるかどうか謎)
+    2. 設定ファイルに従って内容の書き換え
     3. `$ cat << EOF | crontab`のノリでcronに保存
 - `end`コマンドの実装
 

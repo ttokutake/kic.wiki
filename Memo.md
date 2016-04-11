@@ -109,6 +109,7 @@
 - `start`コマンドの実装
   - cronのライブラリがいくつかある？ => https://crates.io/keywords/cron
     - 使うなら[cronparse](https://github.com/kstep/cronparse.rs)が一番まともっぽいが、ドキュメントができていないようなので使うのは様子見か？
+    - そもそもparseすることにはそこまで価値はない
   - crontabコマンドに標準入力受け付けがある模様。OS毎のファイルの位置とかは気にしなくてよさそう => https://hydrocul.github.io/wiki/commands/crontab.html
   - 現状の想定
     1. `$ crontab -l`で現在の設定取得

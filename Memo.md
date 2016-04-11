@@ -106,6 +106,9 @@
 
 # Soon
 
+- `Ok(())`を返す場面の見直し
+  - https://github.com/ttokutake/kic/blob/master/src/lib/setting/mod.rs#L59
+  - 他の箇所も、関数の必要性 + `.map()`の利用で見栄えが良くなる部分があれば直す
 - `start`コマンドの実装
   - cronのライブラリがいくつかある？ => https://crates.io/keywords/cron
     - 使うなら[cronparse](https://github.com/kstep/cronparse.rs)が一番まともっぽいが、ドキュメントができていないようなので使うのは様子見か？

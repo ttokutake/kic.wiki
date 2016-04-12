@@ -120,7 +120,7 @@
     1. `$ crontab -l`で現在の設定取得
     2. 設定ファイルに従って内容の書き換え
     3. `$ cat << EOF | crontab`のノリでcronに保存(ちなみに左のコマンドは実際には使えないので注意)
-  - `process::Command`で標準入力扱う時はこれ？ => http://rustbyexample.com/std_misc/process/pipe.html
+  - `process::Command`で標準入力扱う時はこれ？ => https://www.reddit.com/r/rust/comments/38jhva/piping_string_to_child_process_stdin/
 - `end`コマンドの実装
 - `EssentialLack`エラーが返ってきた時は、関連するcronの記述を削除する所作
 

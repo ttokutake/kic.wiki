@@ -120,6 +120,7 @@
     1. `$ crontab -l`で現在の設定取得
     2. 設定ファイルに従って内容の書き換え
     3. `$ cat << EOF | crontab`のノリでcronに保存(ちなみに左のコマンドは実際には使えないので注意)
+       rustで標準入力扱う時は => http://rustbyexample.com/std_misc/process/pipe.html ?
 - `end`コマンドの実装
 - `EssentialLack`エラーが返ってきた時は、関連するcronの記述を削除する所作
 

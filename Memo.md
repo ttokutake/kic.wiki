@@ -111,6 +111,7 @@
 
 # Soon
 
+- `CannotHappenError`は消して、`unreachable!`を使うようにする
 - `start`コマンドの実装
   - cronのライブラリがいくつかある？ => https://crates.io/keywords/cron
     - 使うなら[cronparse](https://github.com/kstep/cronparse.rs)が一番まともっぽいが、ドキュメントができていないようなので使うのは様子見か？

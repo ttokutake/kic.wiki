@@ -112,7 +112,6 @@
 
 # Soon
 
-- `CannotHappenError`は消して、`unreachable!`を使うようにする
 - `start`コマンドの実装
   - 現状の想定
     1. `$ crontab -l`で現在の設定取得

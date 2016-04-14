@@ -111,6 +111,7 @@
 
 # Soon
 
+- `EssentialLark`時のメッセージで`$ kic init`コマンドを促すのはやめる
 - `CannotHappenError`は消して、`unreachable!`を使うようにする
 - `start`コマンドの実装
   - cronのライブラリがいくつかある？ => https://crates.io/keywords/cron

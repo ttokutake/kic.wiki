@@ -114,15 +114,11 @@
 - `EssentialLark`時のメッセージで`$ kic init`コマンドを促すのはやめる
 - `CannotHappenError`は消して、`unreachable!`を使うようにする
 - `start`コマンドの実装
-  - cronのライブラリがいくつかある？ => https://crates.io/keywords/cron
-    - 使うなら[cronparse](https://github.com/kstep/cronparse.rs)が一番まともっぽいが、ドキュメントができていないようなので使うのは様子見か？
-    - そもそもparseすることにはそこまで価値はない
-  - crontabコマンドに標準入力受け付けがある模様。OS毎のファイルの位置とかは気にしなくてよさそう => https://hydrocul.github.io/wiki/commands/crontab.html
   - 現状の想定
     1. `$ crontab -l`で現在の設定取得
     2. 設定ファイルに従って内容の書き換え
     3. `$ cat << EOF | crontab`のノリでcronに保存(ちなみに左のコマンドは実際には使えないので注意)
-  - `process::Command`で標準入力扱う時はこれ？ => https://www.reddit.com/r/rust/comments/38jhva/piping_string_to_child_process_stdin/
+  - 今のままだと`.`が改行にマッチしないので、設定の入れ替えが出来ていない
 - `end`コマンドの実装
 - `EssentialLack`エラーが返ってきた時は、関連するcronの記述を削除する所作
 

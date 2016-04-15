@@ -114,7 +114,8 @@
 # Soon
 
 - `start`コマンドの実装
-  - `sweep`と`burn`を実際にセットする
+  - `Config::to_hour_and_minute()`のテスト
+  - 今のままでは複数ディレクトリで使った場合が考慮されていない
 - `end`コマンドの実装
 - `EssentialLack`エラーが返ってきた時は、関連するcronの記述を削除する所作
 

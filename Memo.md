@@ -112,7 +112,6 @@
 
 # Soon
 
-- `Regex::new()`の`Err()`は`unreachable!()`にしてあげたほうが良いか？
 - `end`コマンドの実装
 - `EssentialLack`エラーが返ってきた時は、関連するcronの記述を削除する所作
 - cronの`cd <path>`を見て対応するディレクトリが存在しない場合は記述を削除するコマンド

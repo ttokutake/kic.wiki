@@ -112,7 +112,6 @@
 
 # Soon
 
-- `setting::Cron.update()`のテスト作成
 - `$ kic sweep`と`$ kic burn`実行時に標準出力に加えて、ログファイル書き込みを行う
 - `setting::{Config,Ignore,Storage}`のテストを強化
 - `EssentialLack`エラーが返ってきた時は、関連するcronの記述を削除する所作

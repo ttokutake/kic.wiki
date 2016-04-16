@@ -112,7 +112,9 @@
 
 # Soon
 
-- `end`コマンドの実装
+- .kic/storageディレクトリは`EssentialLark`に含めないようにするか？
+- `setting::Cron`のテスト作成
+- cron実行時にログを吐くようにする
 - `EssentialLack`エラーが返ってきた時は、関連するcronの記述を削除する所作
 - cronの`cd <path>`を見て対応するディレクトリが存在しない場合は記述を削除するコマンド
 

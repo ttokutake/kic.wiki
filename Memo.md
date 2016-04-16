@@ -114,7 +114,7 @@
 # Soon
 
 - `start`コマンドの実装
-  - `Config::to_hour_and_minute()`のテスト
+  - `Config::to_hour_and_minute()`のテスト + `NaiveTime`を使って値を抽出
   - 今のままでは複数ディレクトリで使った場合が考慮されていない
 - `end`コマンドの実装
 - `EssentialLack`エラーが返ってきた時は、関連するcronの記述を削除する所作

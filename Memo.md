@@ -118,7 +118,7 @@
 
 - `$ kic patrol`コマンドの実装
   - このコマンドだけは実行禁止ディレクトリのバリデーションをなくす
-  - `Cron.set()`のときにおまけでつけてあげる
+- `setting::Cron::discard()`のテスト
 - `setting::{Config,Ignore}`のテストを強化
 - `EssentialLack`エラーが返ってきた時は、関連するcronの記述を削除する所作
 

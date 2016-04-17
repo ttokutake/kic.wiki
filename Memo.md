@@ -112,8 +112,8 @@
 # Soon
 
 - cronの`cd <path>`を見て対応するディレクトリが存在しない場合は記述を削除するコマンド
-- `EssentialLack`エラーが返ってきた時は、関連するcronの記述を削除する所作
 - `setting::{Config,Ignore}`のテストを強化
+- `EssentialLack`エラーが返ってきた時は、関連するcronの記述を削除する所作
 
 # Reference
 

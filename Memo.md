@@ -121,6 +121,7 @@
 - `setting::Cron::discard()`のテスト
 - `setting::{Config,Ignore}`のテストを強化
 - `EssentialLack`エラーが返ってきた時は、関連するcronの記述を削除する所作
+  - [`cfg!()`](https://doc.rust-lang.org/book/conditional-compilation.html#cfg)を使えばいける？
 
 # Tweet
 

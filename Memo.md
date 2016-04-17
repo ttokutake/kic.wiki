@@ -122,6 +122,10 @@
 - `setting::{Config,Ignore}`のテストを強化
 - `EssentialLack`エラーが返ってきた時は、関連するcronの記述を削除する所作
 
+# Tweet
+
+- `Result.and_then()` + `From::from()`みたいな関数があると非常に便利なのでは？
+
 # Reference
 
 - https://doc.rust-lang.org/std/

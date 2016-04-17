@@ -20,17 +20,15 @@
     - 空ディレクトリは削除される(はず)
   - `$ kic sweep`コマンドでファイルを移動させる先(ゴミ箱)について
     - `"YYYY-MM-DD"`の名前で保存していく。`.kic/warehouse/YYYY-MM-DD/dust`
+  - 実行した日付のディレクトリに`sweep.log`を保存。ただし正常系のログのみ
   - dry-run実装予定
 - `$ kic burn`コマンドで期限切れのゴミ箱を削除
   - 期限をどうするかは`.kic/config.toml`に記述
+  - 実行した日付のディレクトリに`burn.log`を保存。ただし正常系のログのみ
   - dry-run実装予定
-- 定期的な処理には cron を利用する予定
-  - それぞれのユーザはホーム下に`.kicrc`的なファイル(or ディレクトリ)を持つ
-  - `.kicrc`にはとりあえず`.kic`ディレクトリが存在するディレクトリをリストアップする予定
-  - それぞれのユーザの cron に設定値にしたがって実行される`$ kic sweep`と一時間毎に実行される`$ kic burn`を記述
-  - cronの記述は[ここから]と[ここまで]みたいに囲ってあげて、その中を編集する形にする
-  - `.kic/warehouse/YYYY-MM-DD/{sweep,burn}.log`という感じでlog保存する予定
-  - いざ実行して`.kic`が見つからなかった時は`.kicrc`を更新して、cronから記述を削除
+- 定期的な処理には cron を利用する
+  - それぞれのユーザの cron に設定値にしたがって実行される`$ kic sweep`と一日毎に実行される`$ kic burn`を記述
+  - cronの記述は[ここから]と[ここまで]みたいに囲ってあげて、その中を編集する形にしている
 - `$ kic status`コマンド必要？
 - `$ kic restore`コマンド必要？
 
@@ -109,13 +107,13 @@
   - 具体的には以下の箇所
     - https://github.com/ttokutake/kic/blob/master/src/lib/setting/config.rs#L189
     - https://github.com/ttokutake/kic/blob/master/src/lib/setting/config.rs#L241
+    - https://github.com/ttokutake/kic/blob/master/src/lib/setting/cron.rs#L49
 
 # Soon
 
-- `$ kic sweep`と`$ kic burn`実行時に標準出力に加えて、ログファイル書き込みを行う
-- `setting::{Config,Ignore,Storage}`のテストを強化
-- `EssentialLack`エラーが返ってきた時は、関連するcronの記述を削除する所作
 - cronの`cd <path>`を見て対応するディレクトリが存在しない場合は記述を削除するコマンド
+- `EssentialLack`エラーが返ってきた時は、関連するcronの記述を削除する所作
+- `setting::{Config,Ignore}`のテストを強化
 
 # Reference
 

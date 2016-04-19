@@ -108,8 +108,9 @@
 
 # Soon
 
+- `$ kic help`コマンドの作成
+- `$ kic version`コマンドの作成
 - オプション
-  - `--version`
   - `--dry-run`
 - blackboxテスト
   - Rustのintegration testは使えない(と思う)

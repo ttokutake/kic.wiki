@@ -111,6 +111,7 @@
 
 - cronを実際に動かしてなかったので確認してみる
 - `$ kic version`コマンドの作成
+  - http://stackoverflow.com/questions/27840394/how-can-a-rust-program-access-metadata-from-its-cargo-package
 - `$ kic dry-run`(仮)コマンドの作成
 - blackboxテスト
   - Rustのintegration testは使えない(と思う)

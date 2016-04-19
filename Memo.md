@@ -109,7 +109,6 @@
 
 # Soon
 
-- 不必要な`#[macro_use]`がある？
 - cronを実際に動かしてなかったので確認してみる
 - `$ kic version`コマンドの作成
 - `$ kic dry-run`(仮)コマンドの作成

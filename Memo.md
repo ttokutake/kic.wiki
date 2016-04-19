@@ -108,7 +108,7 @@
 
 # Soon
 
-- `$ kic help`コマンドの作成
+- `$ kic help`コマンドの作成。`-h, --help`オプションは削除
 - `$ kic version`コマンドの作成
 - オプション
   - `--dry-run`

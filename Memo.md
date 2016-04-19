@@ -105,10 +105,10 @@
     - https://github.com/ttokutake/kic/blob/master/src/lib/setting/config.rs#L189
     - https://github.com/ttokutake/kic/blob/master/src/lib/setting/config.rs#L241
     - https://github.com/ttokutake/kic/blob/master/src/lib/setting/cron.rs#L49
+- `try!()` + `.ok_or()`の合わせ技は若干のパフォーマンスを犠牲にしている。が特に直す気はない
 
 # Soon
 
-- `$ kic help`コマンドの作成。`-h, --help`オプションは削除
 - `$ kic version`コマンドの作成
 - `$ kic dry-run`(仮)コマンドの作成
 - blackboxテスト

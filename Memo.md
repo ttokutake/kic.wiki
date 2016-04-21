@@ -20,6 +20,7 @@
     - 空ディレクトリは削除される(はず)
   - `$ kic sweep`コマンドでファイルを移動させる先(ゴミ箱)について
     - `"YYYY-MM-DD"`の名前で保存していく。`.kic/warehouse/YYYY-MM-DD/dust`
+  - 削除するディレクトリはゴミ箱に移動ではなく、再作成されるのでパーミッションが変わる可能性がある
   - 実行した日付のディレクトリに`sweep.log`を保存。ただし正常系のログのみ
   - dry-run実装予定
 - `$ kic burn`コマンドで期限切れのゴミ箱を削除
@@ -92,12 +93,7 @@
 
 # Implementation
 
-- `sweep`
-  - 現実装ではディレクトリのパーミッションに差分が出てしまうため、なんとか維持したい
-    - 思いついている有力そうな案は"自分の子供のディレクトリを消していくと自分も空ディレクトリになる"というディレクトリの最も浅いディレクトリをmoveするというもの
-    - O(nlogn)のアルゴリズムは思いついていない
-    - 結局moveできない親ディレクトリをどうするか解決していないので、`$ cp -p`を使うしかないかもしれない
-    - OS依存になることは否めないか？
+- `if cfg!`するのではなく、関数自体を分けるように書く方が効率が良い
 - `OsStr`と`OsString`を直接ファイルに書き込めるようなら、全て`Path`と`PathBuf`で操作するようにしたい
 - [ココ](https://github.com/rust-lang/cargo/blob/master/src/doc/environment-variables.md)にある`"CARGO_PKG_NAME"`がなぜか使えない
 - `Error`について
@@ -106,7 +102,6 @@
     - https://github.com/ttokutake/kic/blob/master/src/lib/setting/config.rs#L189
     - https://github.com/ttokutake/kic/blob/master/src/lib/setting/config.rs#L241
     - https://github.com/ttokutake/kic/blob/master/src/lib/setting/cron.rs#L49
-- `try!()` + `.ok_or()`の合わせ技は若干のパフォーマンスを犠牲にしている。が特に直す気はない
 
 # Soon
 

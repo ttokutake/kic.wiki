@@ -99,6 +99,7 @@
     - 結局moveできない親ディレクトリをどうするか解決していないので、`$ cp -p`を使うしかないかもしれない
     - OS依存になることは否めないか？
 - `OsStr`と`OsString`を直接ファイルに書き込めるようなら、全て`Path`と`PathBuf`で操作するようにしたい
+- [ココ](https://github.com/rust-lang/cargo/blob/master/src/doc/environment-variables.md)にある`"CARGO_PKG_NAME"`がなぜか使えない
 - `Error`について
   - `Error.cause()`を正しくセットした方が良いのかもしれないが、あんまり簡単にできなさそう + 有用性をわかっていないので保留中
   - 具体的には以下の箇所
@@ -109,6 +110,7 @@
 
 # Soon
 
+- `try!()` + `.ok_or()`を`command/{config.rs,ignore.rs}`でも使える
 - cronについて
   - 誰が実行するのか(debian => 実行するユーザー)
   - `$PATH`をちゃんと通さないと実行できない(debian => `/usr/bin:/bin`)

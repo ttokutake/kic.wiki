@@ -112,9 +112,8 @@
 
 - `try!()` + `.ok_or()`を`command/{config.rs,ignore.rs}`でも使える
 - cronについて
-  - 誰が実行するのか(debian => 実行するユーザー)
   - `$PATH`をちゃんと通さないと実行できない(debian => `/usr/bin:/bin`)
-  - http://doc.crates.io/environment-variables.html 使ってなんとかできるか？
+  - http://doc.crates.io/environment-variables.html 使ってなんとかできるか？`kic`の前に`PATH=`をつけるとか？
 - `--dry-run`オプションの作成
   - 空ディレクトリ削除だけちゃんとできなさそうだがどうするか？
 - blackboxテスト

@@ -114,7 +114,8 @@
 - cronについて
   - `$PATH`をちゃんと通さないと実行できない(debian => `/usr/bin:/bin`)
   - http://doc.crates.io/environment-variables.html 使ってなんとかできるか？`kic`の前に`PATH=`をつけるとか？
-- `--dry-run`オプションの作成
+- `dry-run`対応
+  - `$ kic sweep dry-run`と`$ kic burn dry-run`というサブコマンドでいってみるか？
   - 空ディレクトリ削除だけちゃんとできなさそうだがどうするか？
 - blackboxテスト
   - Rustのintegration testは使えない(と思う)

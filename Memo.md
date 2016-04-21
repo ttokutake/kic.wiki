@@ -109,10 +109,13 @@
 
 # Soon
 
-- cronを実際に動かしてなかったので確認してみる
 - `$ kic version`コマンドの作成
   - http://stackoverflow.com/questions/27840394/how-can-a-rust-program-access-metadata-from-its-cargo-package
+- cronについて
+  - 誰が実行するのか(debian => 実行するユーザー)
+  - `$PATH`をちゃんと通さないと実行できない(debian => `/usr/bin:/bin`)
 - `--dry-run`オプションの作成
+  - 空ディレクトリ削除だけちゃんとできなさそうだがどうするか？
 - blackboxテスト
   - Rustのintegration testは使えない(と思う)
   - rubyか？

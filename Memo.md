@@ -105,7 +105,6 @@
 
 # Soon
 
-- `$ kic patrol`でbinへのpathが存在しないものも削除
 - `dry-run`対応
   - `$ kic sweep dry-run`と`$ kic burn dry-run`というサブコマンドでいってみるか？
   - 空ディレクトリ削除だけちゃんとできなさそうだがどうするか？

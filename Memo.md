@@ -105,7 +105,6 @@
 
 # Soon
 
-- `try!()` + `.ok_or()`を使える箇所点検
 - cronについて
   - `$PATH`をちゃんと通さないと実行できない(debian => `/usr/bin:/bin`)
   - http://doc.crates.io/environment-variables.html 使ってなんとかできるか？`kic`の前に`PATH=`をつけるとか？

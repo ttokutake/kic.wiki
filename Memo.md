@@ -105,19 +105,20 @@
 
 # Soon
 
-- `dry-run`
-  - 空ディレクトリ削除についてはちゃんと削除予定のファイルを表示できていないので修正が必要
-  - 雑なアルゴリズム？
-    1. target <- current_dir()
-    2. btreeset <- {target}, queue <- {target}.
-    3. target <- queue.pop().
-    4. if file exists in target, btreeset.delete(target).
-    5. queue <- queue + [dir list included in target].
-    6. if queue = {}, return btreeset.
-    7. if queue != {}, goto 3.
 - `sweep`
   - 作成時間を調べて、直近 1 時間で作成されていたら削除しない。`all`をつけると本当にすべて削除とか
   - というか`moratorium`というコンフィグで猶予期間を設定したい
+- `dry-run`
+  - 空ディレクトリ削除についてはちゃんと削除予定のファイルを表示できていないので修正が必要
+  - 雑なアルゴリズム。
+    1. target <- current_dir()
+    2. btreeset <- {target}, queue <- {target}.
+    3. target <- queue.pop().
+    4. if file exists in target, btreeset.delete(target and its ancestor).
+    5. queue <- queue + [dir list included in target].
+    6. if queue = {}, return btreeset.
+    7. if queue != {}, goto 3.
+  - せっかく上記のような実装をするなら`dirs_ordered_by_descending_depth()`も使わないようにしたい
 - blackboxテスト
   - Rustのintegration testは使えない(と思う)
   - rubyか？

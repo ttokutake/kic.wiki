@@ -106,7 +106,8 @@
 # Soon
 
 - `sweep`
-  - 作成時間を調べて、直近 1 時間で作成されていたら削除しない。`all`をつけると本当にすべて削除とか
+  - 作成時間を調べて、直近10分で作成されていたら削除しない。`all`をつけると本当にすべて削除とか
+    - 無事unix timestampは取り出せたので、比較してtrue or falseを正確に返す
   - というか`moratorium`というコンフィグで猶予期間を設定したい
 - `setting::Storage`の`log_file`が`Option`である必要はなさそう。`Storage::new()`で指定させれば良い
 - `dry-run`

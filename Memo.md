@@ -105,8 +105,6 @@
 
 # Soon
 
-- `sweep`
-  - `moratorium`というコンフィグで猶予期間を設定したい (現在は固定で10分)
 - `setting::Storage`の`log_file`が`Option`である必要はなさそう。`Storage::new()`で指定させれば良い
 - `dry-run`
   - 空ディレクトリ削除についてはちゃんと削除予定のファイルを表示できていないので修正が必要

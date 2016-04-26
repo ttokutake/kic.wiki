@@ -106,15 +106,9 @@
 # Soon
 
 - `dry-run`
-  - 空ディレクトリ削除についてはちゃんと削除予定のファイルを表示できていないので修正が必要
-  - 雑なアルゴリズム。
-    1. target <- current_dir()
-    2. btreeset <- {target}, queue <- {target}.
-    3. target <- queue.pop().
-    4. if file exists in target, btreeset.delete(target and its ancestor).
-    5. queue <- queue + [dir list included in target].
-    6. if queue = {}, return btreeset.
-    7. if queue != {}, goto 3.
+  - `potential_empty_dirs()`という関数をとりあえず作成。
+  - 上記関数のテストでちゃんと動くか確認。
+  - テストがOKならこちらの関数を利用するように実装を変更。
   - せっかく上記のような実装をするなら`dirs_ordered_by_descending_depth()`も使わないようにしたい
 - blackboxテスト
   - Rustのintegration testは使えない(と思う)

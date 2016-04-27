@@ -106,10 +106,8 @@
 # Soon
 
 - `dry-run`
-  - `potential_empty_dirs()`という関数を作成
-  - 上記関数のテストでちゃんと動くか確認
-  - テストがOKならこちらの関数を利用するように実装を変更
-  - せっかく上記のような実装をするなら`dirs_ordered_by_descending_depth()`も使わないようにしたい
+  - `lib::fs`について、テストデータとして隠しファイルを扱わないとならない
+  - `potentially_empty_dirs()`で消える予定のファイルを引数にとって、そいつらをファイルとして認識しないようにする
 - blackboxテスト
   - Rustのintegration testは使えない(と思う)
   - rubyか？

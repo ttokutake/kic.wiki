@@ -106,7 +106,7 @@
 # Soon
 
 - `dry-run`
-  - `la()`のテストは順不同な比較をしたい
+  - `la()`のテストが汚いので直す
   - `potentially_empty_dirs()`で消える予定のファイルを引数にとって、そいつらをファイルとして認識しないようにする
 - blackboxテスト
   - Rustのintegration testは使えない(と思う)

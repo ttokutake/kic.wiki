@@ -93,8 +93,8 @@
 
 # Implementation
 
-- `OsStr`と`OsString`を直接ファイルに書き込めるようなら、全て`Path`と`PathBuf`で操作するようにしたい
 - [ココ](https://github.com/rust-lang/cargo/blob/master/src/doc/environment-variables.md)にある`"CARGO_PKG_NAME"`がなぜか使えない
+- `OsStr`と`OsString`を直接ファイルに書き込めるようなら、全て`Path`と`PathBuf`で操作するようにしたい
 - `Error`について
   - `Error.cause()`を正しくセットした方が良いのかもしれないが、あんまり簡単にできなさそう + 有用性をわかっていないので保留中
   - 具体的には以下の箇所
@@ -104,8 +104,6 @@
 
 # Soon
 
-- `dry-run`
-  - `potentially_empty_dirs()`で消える予定のファイルを引数にとって、そいつらをファイルとして認識しないようにする
 - 以前やっていたようにignoreファイル内のカレントディレクトリを必ずつけるようにする方が良さそう
 - `if cfg!`するのではなく、関数自体を分けるように書く方が効率が良い
 - blackboxテスト

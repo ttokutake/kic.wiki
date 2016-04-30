@@ -105,6 +105,7 @@
 # Soon
 
 - `lib::fs`の関数の内、メソッド記法にしたほうが良いものを変更しておく
+- `supply_current_dir_prefix()`: `/`ではなくrootならという条件にする
 - blackboxテスト
   - Rustのintegration testは使えない(と思う)
   - rubyか？

@@ -85,11 +85,6 @@
   - `struct`や`enum`には必ず`Debug`をderive
   - `Error`を実装するものは必ず`PartialEq`をderive
 
-# Dependency on OS
-
-- 実行禁止ディレクトリはLinuxしか登録していない
-- 隠しファイルの判定はいまのところWindows対応していない
-
 # Implementation
 
 - `DirEntryExt.file_name_string()`に関しては`file_name_str()`とした方がいろいろうまくまとまるはずだが、lifetime問題で断念している
@@ -105,11 +100,11 @@
 
 # Soon
 
-- ヘルプメッセージを改善したほうが良い。特殊な用語をなるべくつかわない文にする
-  - ヘルプメッセージにcronの名前を出している
-- blackboxテスト
-  - Rustのintegration testは使えない(と思う)
-  - rubyか？
+- rubyでblackboxテスト作成
+- 実行禁止ディレクトリにMacとWindowsのものを追加
+- Windows対応
+  - 隠しファイルの判定 ("."から始まるファイルも現状通り無視する)
+  - `start`, `end`, `patrol` (ヘルプメッセージも修正)
 
 # Reference
 

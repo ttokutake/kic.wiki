@@ -87,7 +87,7 @@
 
 # Implementation
 
-- lifetime問題でリファクタリングできない
+- 以下のようにうまくまとめたいが、lifetime問題が解決しない
 ```rust
 trait DirEntryExt {
   fn file_name_str(&self) -> Option<&str>;
@@ -107,7 +107,17 @@ impl DirEntryExt for WalkDirEntry {
   }
 }
 ```
-- `is_recently_accessed()`を`AsRef<Path>`に対する`trait`のメソッドとして定義してみたが、使い方がよくわからなかった
+- `trait`化してみたものの、使い方がよくわからなかった
+```rust
+trait PathExt {
+  fn is_recently_accessed<D: Borrow<Duration>>(&self, moratorium: D) -> bool;
+}
+impl PathExt for AsRef<Path> {
+  fn is_recently_accessed<D: Borrow<Duration>>(&self, moratorium: D) -> bool {
+    ...
+  }
+}
+```
 - [ココ](https://github.com/rust-lang/cargo/blob/master/src/doc/environment-variables.md)にある`"CARGO_PKG_NAME"`がなぜか使えない
 - `OsStr`と`OsString`を直接ファイルに書き込めるようなら、全て`Path`と`PathBuf`で操作するようにしたい
 

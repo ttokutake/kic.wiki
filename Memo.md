@@ -87,16 +87,29 @@
 
 # Implementation
 
-- `DirEntryExt.file_name_string()`に関しては`file_name_str()`とした方がいろいろうまくまとまるはずだが、lifetime問題で断念している
+- lifetime問題でリファクタリングできない
+```rust
+trait DirEntryExt {
+  fn file_name_str(&self) -> Option<&str>;
+
+  fn is_hidden(&self) -> bool {
+    self.file_name_str().map_or(false, is_hidden_name)
+  }
+}
+impl DirEntryExt for DirEntry {
+  fn file_name_str(&self) -> Option<&str> {
+    self.file_name().to_str()
+  }
+}
+impl DirEntryExt for WalkDirEntry {
+  fn file_name_str(&self) -> Option<&str> {
+    self.file_name().to_str()
+  }
+}
+```
 - `is_recently_accessed()`を`AsRef<Path>`に対する`trait`のメソッドとして定義してみたが、使い方がよくわからなかった
 - [ココ](https://github.com/rust-lang/cargo/blob/master/src/doc/environment-variables.md)にある`"CARGO_PKG_NAME"`がなぜか使えない
 - `OsStr`と`OsString`を直接ファイルに書き込めるようなら、全て`Path`と`PathBuf`で操作するようにしたい
-- `Error`について
-  - `Error.cause()`を正しくセットした方が良いのかもしれないが、あんまり簡単にできなさそう + 有用性をわかっていないので保留中
-  - 具体的には以下の箇所
-    - https://github.com/ttokutake/kic/blob/master/src/lib/setting/config.rs#L189
-    - https://github.com/ttokutake/kic/blob/master/src/lib/setting/config.rs#L241
-    - https://github.com/ttokutake/kic/blob/master/src/lib/setting/cron.rs#L49
 
 # Soon
 

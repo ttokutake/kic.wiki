@@ -93,6 +93,7 @@
 
 # Implementation
 
+- `is_recently_accessed()`を`AsRef<Path>`に対する`trait`のメソッドとして定義してみたが、使い方がよくわからなかった
 - [ココ](https://github.com/rust-lang/cargo/blob/master/src/doc/environment-variables.md)にある`"CARGO_PKG_NAME"`がなぜか使えない
 - `OsStr`と`OsString`を直接ファイルに書き込めるようなら、全て`Path`と`PathBuf`で操作するようにしたい
 - `Error`について
@@ -104,7 +105,6 @@
 
 # Soon
 
-- `lib::fs`の関数の内、メソッド記法にしたほうが良いものを変更しておく
 - `supply_current_dir_prefix()`: `/`ではなくrootならという条件にする
 - blackboxテスト
   - Rustのintegration testは使えない(と思う)

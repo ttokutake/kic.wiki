@@ -92,6 +92,7 @@
 
 # Implementation
 
+- `DirEntryExt.file_name_string()`に関しては`file_name_str()`とした方がいろいろうまくまとまるはずだが、lifetime問題で断念している
 - `is_recently_accessed()`を`AsRef<Path>`に対する`trait`のメソッドとして定義してみたが、使い方がよくわからなかった
 - [ココ](https://github.com/rust-lang/cargo/blob/master/src/doc/environment-variables.md)にある`"CARGO_PKG_NAME"`がなぜか使えない
 - `OsStr`と`OsString`を直接ファイルに書き込めるようなら、全て`Path`と`PathBuf`で操作するようにしたい

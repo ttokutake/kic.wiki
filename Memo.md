@@ -124,6 +124,7 @@ impl PathExt for AsRef<Path> {
 # Soon
 
 - rubyでblackboxテスト作成
+- `$ kic ignore {add,remove}`でディレクトリの指定を可能にする
 - 実行禁止ディレクトリにMacとWindowsのものを追加
 - Windows対応
   - 隠しファイルの判定 ("."から始まるファイルも現状通り無視する)

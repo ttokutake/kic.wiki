@@ -86,6 +86,11 @@
 
 # Implementation
 
+- `$ kic ignore {add,remove}`でディレクトリの指定を可能にする
+- 実行禁止ディレクトリにMacとWindowsのものを追加
+- Windows対応
+  - 隠しファイルの判定 ("."から始まるファイルも現状通り無視する)
+  - `start`, `end`, `patrol` (ヘルプメッセージも修正)
 - 以下のようにうまくまとめたいが、lifetime問題が解決しない
 ```rust
 trait DirEntryExt {
@@ -124,13 +129,3 @@ impl PathExt for AsRef<Path> {
 
 - rubyでblackboxテスト作成
   - 各コマンドに対するテストを作成
-- `$ kic ignore {add,remove}`でディレクトリの指定を可能にする
-- 実行禁止ディレクトリにMacとWindowsのものを追加
-- Windows対応
-  - 隠しファイルの判定 ("."から始まるファイルも現状通り無視する)
-  - `start`, `end`, `patrol` (ヘルプメッセージも修正)
-
-# Reference
-
-- https://doc.rust-lang.org/std/
-- http://doc.crates.io/crates-io.html

@@ -123,6 +123,7 @@ impl PathExt for AsRef<Path> {
 # Soon
 
 - rubyでblackboxテスト作成
+  - gemはscriptディレクトリに保存するようにして、`$ bundle exec`を通して実行するようにする
 - `$ kic ignore {add,remove}`でディレクトリの指定を可能にする
 - 実行禁止ディレクトリにMacとWindowsのものを追加
 - Windows対応

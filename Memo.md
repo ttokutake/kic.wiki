@@ -127,5 +127,6 @@ impl PathExt for AsRef<Path> {
 
 # Soon
 
+- `burn`でも0を許容する
 - rubyでblackboxテスト作成
   - 各コマンドに対するテストを作成

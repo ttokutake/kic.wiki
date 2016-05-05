@@ -128,5 +128,6 @@ impl PathExt for AsRef<Path> {
 # Soon
 
 - `burn`でも0を許容する
+- stdinを受け取るときに一度フラッシュするべきか？
 - rubyでblackboxテスト作成
   - 各コマンドに対するテストを作成

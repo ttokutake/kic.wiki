@@ -128,5 +128,6 @@ impl PathExt for AsRef<Path> {
 # Soon
 
 - stdinを受け取るときに一度フラッシュするべきか？
+  - クリアするメソッドはなさそうなので、lib::ioに作成する
 - rubyでblackboxテスト作成
   - 各コマンドに対するテストを作成

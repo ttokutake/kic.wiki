@@ -111,17 +111,6 @@ impl DirEntryExt for WalkDirEntry {
   }
 }
 ```
-- `trait`化してみたものの、使い方がよくわからなかった
-```rust
-trait PathExt {
-  fn is_recently_accessed<D: Borrow<Duration>>(&self, moratorium: D) -> bool;
-}
-impl PathExt for AsRef<Path> {
-  fn is_recently_accessed<D: Borrow<Duration>>(&self, moratorium: D) -> bool {
-    ...
-  }
-}
-```
 - [ココ](https://github.com/rust-lang/cargo/blob/master/src/doc/environment-variables.md)にある`"CARGO_PKG_NAME"`がなぜか使えない
 - `OsStr`と`OsString`を直接ファイルに書き込めるようなら、全て`Path`と`PathBuf`で操作するようにしたい
 

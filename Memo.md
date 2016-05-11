@@ -116,7 +116,6 @@ impl DirEntryExt for WalkDirEntry {
 
 # Soon
 
-- "sweep"の空ディレクトリ削除にバグあり
 - rubyでblackboxテスト作成
   - 各コマンドに対するテストを作成
 - stdinを受け取るときに一度フラッシュするべきか？

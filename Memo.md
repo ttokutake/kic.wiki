@@ -117,7 +117,10 @@ impl DirEntryExt for WalkDirEntry {
 # Soon
 
 - rubyでblackboxテスト作成
-  - 各コマンドに対するテストを作成
+  - `burn`
+  - `start`
+  - `end`
+  - `patrol`
 - stdinを受け取るときに一度フラッシュするべきか？
   - クリアするメソッドはなさそうなので、lib::ioに作成する
 - `main()`でコマンドライン引数を算出しておいて、`execution()`に渡す。テストが書きやすくなるはず

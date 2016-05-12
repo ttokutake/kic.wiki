@@ -116,7 +116,6 @@ impl DirEntryExt for WalkDirEntry {
 
 # Soon
 
-- リネーム: `squeeze_empty_dirs()` => `squeeze_dirs()`
 - rubyでblackboxテスト作成
   - `burn`
   - `start`

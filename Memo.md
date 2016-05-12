@@ -117,7 +117,6 @@ impl DirEntryExt for WalkDirEntry {
 # Soon
 
 - rubyでblackboxテスト作成
-  - `burn`
   - `start`
   - `end`
   - `patrol`

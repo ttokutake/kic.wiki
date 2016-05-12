@@ -86,12 +86,10 @@
 
 # Implementation
 
-- `$ kic ignore {add,remove}`でディレクトリの指定を可能にする
-- 実行禁止ディレクトリにMacとWindowsのものを追加
 - Windows対応
   - 隠しファイルの判定 ("."から始まるファイルも現状通り無視する)
   - `start`, `end`, `patrol` (ヘルプメッセージも修正)
-- 以下のようにうまくまとめたいが、lifetime問題が解決しない
+- 以下のようにうまくまとめたいが、lifetime問題が解決しない。`Box`使うしかないのか？
 ```rust
 trait DirEntryExt {
   fn file_name_str(&self) -> Option<&str>;
@@ -123,3 +121,6 @@ impl DirEntryExt for WalkDirEntry {
 - stdinを受け取るときに一度フラッシュするべきか？
   - クリアするメソッドはなさそうなので、lib::ioに作成する
 - `main()`でコマンドライン引数を算出しておいて、`execution()`に渡す。テストが書きやすくなるはず
+- 実行禁止ディレクトリにMacとWindowsのものを追加
+- `$ kic ignore {add,remove}`でディレクトリの指定を可能にする
+- README.mdの作成

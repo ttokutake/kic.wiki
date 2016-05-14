@@ -87,6 +87,7 @@
 # Implementation
 
 - Windows対応
+  - 実行禁止ディレクトリの追加
   - 隠しファイルの判定 ("."から始まるファイルも現状通り無視する)
   - `start`, `end`, `patrol` (ヘルプメッセージも修正)
 - 以下のようにうまくまとめたいが、lifetime問題が解決しない。`Box`使うしかないのか？
@@ -114,6 +115,5 @@ impl DirEntryExt for WalkDirEntry {
 
 # Soon
 
-- 実行禁止ディレクトリにMacとWindowsのものを追加
 - `$ kic ignore {add,remove}`でディレクトリの指定を可能にする
 - README.mdの作成

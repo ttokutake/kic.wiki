@@ -115,8 +115,6 @@ impl DirEntryExt for WalkDirEntry {
 # Soon
 
 - rubyでblackboxテスト作成
-  - `start`
-  - `end`
   - `patrol`
 - stdinを受け取るときに一度フラッシュするべきか？
   - クリアするメソッドはなさそうなので、lib::ioに作成する

@@ -116,7 +116,6 @@ impl DirEntryExt for WalkDirEntry {
 
 - stdinを受け取るときに一度フラッシュするべきか？
   - クリアするメソッドはなさそうなので、lib::ioに作成する
-- `main()`でコマンドライン引数を算出しておいて、`execution()`に渡す。テストが書きやすくなるはず
 - 実行禁止ディレクトリにMacとWindowsのものを追加
 - `$ kic ignore {add,remove}`でディレクトリの指定を可能にする
 - README.mdの作成

@@ -114,8 +114,6 @@ impl DirEntryExt for WalkDirEntry {
 
 # Soon
 
-- stdinを受け取るときに一度フラッシュするべきか？
-  - クリアするメソッドはなさそうなので、lib::ioに作成する
 - 実行禁止ディレクトリにMacとWindowsのものを追加
 - `$ kic ignore {add,remove}`でディレクトリの指定を可能にする
 - README.mdの作成

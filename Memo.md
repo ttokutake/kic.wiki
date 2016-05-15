@@ -115,5 +115,4 @@ impl DirEntryExt for WalkDirEntry {
 
 # Soon
 
-- `Ignore.create()`で存在しないファイルをフィルター
 - README.mdの作成

@@ -115,5 +115,5 @@ impl DirEntryExt for WalkDirEntry {
 
 # Soon
 
-- `$ kic ignore {add,remove}`でディレクトリの指定を可能にする
+- `Ignore.create()`で存在しないファイルをフィルター
 - README.mdの作成
